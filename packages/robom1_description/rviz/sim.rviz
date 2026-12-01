@@ -64,6 +64,15 @@ Visualization Manager:
         Durability Policy: Volatile
         Depth: 5
       Normalize Range: true
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Shuttle estimate (magenta)
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /shuttle/estimate/markers
+        Reliability Policy: Reliable
+        Durability Policy: Volatile
+        Depth: 10
   Tools:
     - Class: rviz_default_plugins/Interact
     - Class: rviz_default_plugins/MoveCamera

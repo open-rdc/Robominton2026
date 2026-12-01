@@ -17,6 +17,22 @@ Ubuntu 20.04 / ROS 2 FoxyによるDocker開発環境を提供しています。
 
 シミュレーションのモデルと制約は [シミュレーション仕様](docs/simulation.md) を参照してください。
 
+## センサからの位置・軌道推定（ローカル開発ブランチ）
+
+`dev/shuttle-estimation` は、共有simブランチを起点に画像とピッチ可動2D LiDARから
+シャトル位置・速度・未来軌道を推定する実験を追加したブランチです。
+推定器は羽の正解位置を使用せず、別の評価ノードが正解との誤差を計算します。
+
+```bash
+bash scripts/foxy.sh build
+bash scripts/foxy.sh estimate-gui
+```
+
+紫の球・線が推定位置・予測軌道です。台車は静止して観測します。
+センサ、アルゴリズム、カメラ単独との比較、検証範囲は
+[シャトル位置・軌道推定](docs/shuttle_estimation.md)を参照してください。
+この開発ブランチはローカルのみで、以下のclone例は元の共有simブランチを取得します。
+
 ## 必要環境
 
 | 項目 | 要件 |
@@ -102,6 +118,7 @@ Dockerfileやコンテナ内の依存パッケージを変更した場合は、�
 | `bash scripts/foxy.sh build` | ROSパッケージのビルド |
 | `bash scripts/foxy.sh test` | 単体テストと結果の確認 |
 | `bash scripts/foxy.sh smoke` | ROSノード間の通信・動作・終了処理の検証 |
+| `bash scripts/foxy.sh estimate-smoke` | センサ由来の位置・軌道推定とカメラ単独比較の検証 |
 | `bash scripts/foxy.sh shell` | Foxy環境の対話シェル起動。終了は `exit` |
 
 スモークテストは、自動追従・手動操作・目標位置への追従・ラケット衝突の4モードを検証します。

@@ -1,0 +1,12 @@
+shuttle_estimator:
+  ros__parameters:
+    # Known-size prior: must match the target being observed (sphere in this sandbox).
+    shuttle_radius: 0.035
+    # Model prior; not estimated from the sensors in this prototype.
+    shuttle_drag: 0.12
+    track_timeout: 0.5
+    acceleration_noise: 4.0
+    prediction_horizon: 2.0
+    sync_tolerance: 0.005
+    aim_lead_time: 0.1  # angular lead derived from successive camera bearings, seconds
+    # aim_lidar/use_lidar are launch arguments; avoid Foxy named-node YAML overriding them.
