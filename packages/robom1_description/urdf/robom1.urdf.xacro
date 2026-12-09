@@ -1,5 +1,6 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robom1">
+  <xacro:arg name="camera_pitch" default="0.0"/>
   <xacro:arg name="wheelbase" default="0.52"/>
   <xacro:arg name="track" default="0.48"/>
   <xacro:arg name="wheel_radius" default="0.09"/>
@@ -59,7 +60,7 @@
   <joint name="mast_joint" type="fixed"><parent link="base_link"/><child link="mast_link"/><origin xyz="0 0 0.43"/></joint>
   <!-- Absolute sensor positions: camera (0.12,0,1.0), lidar (0.18,0,0.90). -->
   <xacro:box_link name="camera_link" size="0.06 0.10 0.04" mass="0.1" color="black"/>
-  <joint name="camera_joint" type="fixed"><parent link="base_link"/><child link="camera_link"/><origin xyz="0.12 0 0.78"/></joint>
+  <joint name="camera_joint" type="fixed"><parent link="base_link"/><child link="camera_link"/><origin xyz="0.12 0 0.78" rpy="0 $(arg camera_pitch) 0"/></joint>
   <link name="camera_optical_frame"/>
   <joint name="camera_optical_joint" type="fixed"><parent link="camera_link"/><child link="camera_optical_frame"/><origin rpy="${-pi/2} 0 ${-pi/2}"/></joint>
   <xacro:box_link name="lidar_link" size="0.07 0.07 0.06" mass="0.2" color="orange"/>

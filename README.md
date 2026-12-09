@@ -18,6 +18,9 @@ bash scripts/foxy.sh chase-gui
 ```
 
 まず静止球へ接近して約45cmで停止するテストです。
+投げた球を追う場合は `bash scripts/foxy.sh throw-gui`、投げ直しは別端末で
+`bash scripts/foxy.sh throw-again` を実行します。投射デモは下向き・広視野のカメラ条件を使い、
+着地後に接近する試験です。
 [アルゴリズム、実カメラ入力、制約、検証手順](docs/monocular_chase.md)を参照してください。
 
 ## 実装内容
