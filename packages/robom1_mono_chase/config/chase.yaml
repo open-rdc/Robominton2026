@@ -1,0 +1,23 @@
+/**:
+  ros__parameters:
+    ball_diameter: 0.05
+    ball_color: white
+    threshold: 180
+    min_diameter_px: 5.0
+    max_diameter_px: 180.0
+    roi_padding_px: 80
+    min_depth: 0.2
+    max_depth: 5.0
+    smoothing_alpha: 0.4
+    required_observations: 3
+    observation_timeout: 0.25
+    max_image_age: 0.2
+    control_rate: 20.0
+    position_gain: 0.8
+    max_speed: 0.6
+    acceleration: 0.6
+    stop_distance: 0.45
+    enable_motion: false
+    world_frame: odom
+    base_frame: base_footprint
+    publish_debug: false

@@ -4,11 +4,24 @@ repo_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 export LOCAL_UID="$(id -u)"
 export LOCAL_GID="$(id -g)"
 cd "$repo_dir"
+setup_camera() {
+  export MONO_CAMERA_DEVICE="${MONO_CAMERA_DEVICE:-/dev/video0}"
+  [[ -c "$MONO_CAMERA_DEVICE" ]] || { echo "Camera device missing: $MONO_CAMERA_DEVICE" >&2; exit 1; }
+  export MONO_VIDEO_GID="$(stat -c '%g' "$MONO_CAMERA_DEVICE")"
+}
 case "${1:-shell}" in
   image) docker compose build foxy ;;
   build) docker compose run --rm foxy bash -c 'colcon build --symlink-install' ;;
   test) docker compose run --rm foxy bash -c 'colcon test --event-handlers console_direct+ && colcon test-result --verbose' ;;
   smoke) docker compose run --rm foxy python3 /ws/src/Robominton2026/scripts/smoke_test.py ;;
+  camera-shell)
+    setup_camera
+    docker compose -f compose.yaml -f compose.camera.yaml run --rm foxy bash --rcfile /usr/local/bin/robominton-entrypoint
+    ;;
+  camera-gui) bash "$repo_dir/scripts/foxy.sh" gui --mono-camera capture:=true debug:=true "${@:2}" ;;
+  chase-smoke) docker compose run --rm foxy python3 /ws/src/Robominton2026/scripts/mono_chase_smoke_test.py ;;
+  chase) docker compose run --rm -T foxy ros2 launch --noninteractive robom1_mono_chase sim.launch.py rviz:=false "${@:2}" ;;
+  chase-gui) bash "$repo_dir/scripts/foxy.sh" gui --mono-chase "${@:2}" ;;
   estimate-smoke) docker compose run --rm foxy python3 /ws/src/Robominton2026/scripts/estimation_smoke_test.py ;;
   estimate) docker compose run --rm foxy ros2 launch robom1_bringup estimation.launch.py rviz:=false "${@:2}" ;;
   estimate-gui) bash "$repo_dir/scripts/foxy.sh" gui --estimation "${@:2}" ;;
@@ -28,14 +41,27 @@ case "${1:-shell}" in
       echo 'No X11 authentication cookie found for DISPLAY.' >&2
       exit 1
     fi
+    launch_package=robom1_bringup
     launch_file=sim.launch.py
     if [[ "${2:-}" == '--estimation' ]]; then
       launch_file=estimation.launch.py
       shift
     fi
-    docker compose -f compose.yaml -f compose.gui.yaml run --rm -T foxy \
-      ros2 launch --noninteractive robom1_bringup "$launch_file" rviz:=true "${@:2}"
+    if [[ "${2:-}" == '--mono-chase' ]]; then
+      launch_package=robom1_mono_chase
+      shift
+    fi
+    gui_compose=(docker compose -f compose.yaml -f compose.gui.yaml)
+    if [[ "${2:-}" == '--mono-camera' ]]; then
+      setup_camera
+      launch_package=robom1_mono_chase
+      launch_file=camera.launch.py
+      gui_compose+=(-f compose.camera.yaml)
+      shift
+    fi
+    "${gui_compose[@]}" run --rm -T foxy \
+      ros2 launch --noninteractive "$launch_package" "$launch_file" rviz:=true "${@:2}"
     ;;
   shell) docker compose run --rm foxy bash --rcfile /usr/local/bin/robominton-entrypoint ;;
-  *) echo 'Usage: bash scripts/foxy.sh {image|build|test|smoke|sim|gui|estimate|estimate-gui|estimate-smoke|shell}' >&2; exit 2 ;;
+  *) echo 'Usage: bash scripts/foxy.sh {image|build|test|smoke|sim|gui|estimate|estimate-gui|estimate-smoke|chase|chase-gui|chase-smoke|camera-shell|camera-gui|shell}' >&2; exit 2 ;;
 esac

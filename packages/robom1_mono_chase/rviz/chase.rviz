@@ -1,0 +1,89 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+- Class: rviz_common/Views
+  Name: Views
+Visualization Manager:
+  Class: ''
+  Enabled: true
+  Name: root
+  Value: true
+  Global Options:
+    Background Color: 35; 38; 45
+    Fixed Frame: odom
+    Frame Rate: 30
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Value: true
+    Cell Size: 1
+    Plane Cell Count: 30
+  - Class: rviz_default_plugins/RobotModel
+    Name: Robot
+    Enabled: true
+    Value: true
+    Visual Enabled: true
+    Collision Enabled: false
+    Description Source: Topic
+    Description Topic:
+      Value: /robot_description
+      Reliability Policy: Reliable
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Depth: 1
+  - Class: rviz_default_plugins/Image
+    Name: Synthetic Camera
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /camera/image_raw
+      Reliability Policy: Best Effort
+      Durability Policy: Volatile
+      Depth: 5
+    Normalize Range: true
+  - Class: rviz_default_plugins/Marker
+    Name: 50mm target (white)
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /mono_fixture/marker
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      Depth: 10
+  - Class: rviz_default_plugins/Marker
+    Name: Estimate (magenta)
+    Enabled: true
+    Value: true
+    Topic:
+      Value: /mono_chase/marker
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      Depth: 10
+  Tools:
+  - Class: rviz_default_plugins/Interact
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
+  - Class: rviz_default_plugins/SetGoal
+    Topic:
+      Value: /goal_pose
+      Reliability Policy: Reliable
+      Durability Policy: Volatile
+      Depth: 5
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 6.0
+      Pitch: 0.75
+      Yaw: 3.9
+      Focal Point:
+        X: 2.0
+        Y: 0.3
+        Z: 0.5
+      Target Frame: odom
+Window Geometry:
+  Width: 1280
+  Height: 800

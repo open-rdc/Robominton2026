@@ -6,6 +6,20 @@ ROS 2を用いて、移動台車・センサ・ラケットの制御とシャト
 現在は、4輪独立操舵・独立駆動台車の簡易シミュレーションと、
 Ubuntu 20.04 / ROS 2 FoxyによるDocker開発環境を提供しています。
 
+## 単眼50mm球への台車追従
+
+`dev/monocular-ball-chase` に単眼専用パッケージ `robom1_mono_chase` を追加しています。
+画像上の大きさと実直径50mmから位置を推定し、台車を対象の床面投影位置へ近づけます。
+LiDAR・ステレオ画像・正解位置は入力に使いません。ラケットは動かしません。
+
+```bash
+bash scripts/foxy.sh build
+bash scripts/foxy.sh chase-gui
+```
+
+まず静止球へ接近して約45cmで停止するテストです。
+[アルゴリズム、実カメラ入力、制約、検証手順](docs/monocular_chase.md)を参照してください。
+
 ## 実装内容
 
 - 4輪独立操舵台車、ラケット、カメラ、ピッチ可動2D LiDARのURDFモデル

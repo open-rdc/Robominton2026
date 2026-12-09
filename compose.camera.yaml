@@ -1,0 +1,7 @@
+# Optional single V4L2 camera. The script supplies the real device group ID.
+services:
+  foxy:
+    devices:
+      - ${MONO_CAMERA_DEVICE:-/dev/video0}:/dev/video0
+    group_add:
+      - ${MONO_VIDEO_GID:?Use scripts/foxy.sh camera-shell or camera-gui}

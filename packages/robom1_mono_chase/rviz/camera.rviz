@@ -1,0 +1,24 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Name: root
+  Value: true
+  Global Options:
+    Fixed Frame: camera_optical_frame
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Image
+      Name: Monocular detection
+      Enabled: true
+      Value: true
+      Topic:
+        Value: /mono_chase/debug_image
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        Depth: 1
+Window Geometry:
+  Width: 1000
+  Height: 700
