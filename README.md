@@ -205,3 +205,8 @@ ros2 launch robom1_bringup sim.launch.py impact_demo:=true
 - [Docker開発環境](docs/docker_foxy.md)：環境構築、操作、更新、トラブル対処
 - [シミュレーション仕様](docs/simulation.md)：モデル、トピック、制御指令、衝突・軌道予測
 - [設計資料](docs/README.md)：機体仕様、配線、担当分担の資料構成
+
+単眼追従デモは直径100mmの4輪固定オムニホイール（暫定X配置）を使用します。
+寸法・車輪速度の設定と再現範囲は [単眼追従の説明](docs/monocular_chase.md#100mmオムニホイールの台車モデル) を参照してください。
+
+実Webカメラの認識・距離表示・JSON APIは [Jetson実カメラの手順](docs/jetson_ball_camera.md) を参照してください。

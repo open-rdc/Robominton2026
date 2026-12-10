@@ -18,7 +18,7 @@ import rclpy
 from geometry_msgs.msg import PointStamped, Twist
 from nav_msgs.msg import Odometry
 from std_msgs.msg import String
-from sensor_msgs.msg import Image
+from sensor_msgs.msg import Image, JointState
 from rclpy.qos import qos_profile_sensor_data
 from std_srvs.srv import SetBool
 
@@ -42,7 +42,9 @@ def run(encoding, initially_enabled, motion='fixed'):
         node = rclpy.create_node('mono_smoke')
         odom, states, commands, estimates, truth = [], [], [], {}, {}
         debug_frames = []
+        joints = []
         subscriptions = [
+            node.create_subscription(JointState, 'joint_states', lambda msg: joints.append(msg), 10),
             node.create_subscription(Image, 'mono_chase/debug_image', lambda msg: debug_frames.append(msg), qos_profile_sensor_data),
             node.create_subscription(Odometry, 'odom', lambda msg: odom.append(msg), 10),
             node.create_subscription(String, 'mono_chase/status', lambda msg: states.append(json.loads(msg.data)), 10),
@@ -72,6 +74,15 @@ def run(encoding, initially_enabled, motion='fixed'):
                 service('mono_chase/enable_motion', True)
                 spin(1.2)
             assert any(math.hypot(x, y) > .1 for x, y in commands)
+            expected = {name+'_wheel_joint' for name in
+                        ('front_left', 'front_right', 'rear_left', 'rear_right')}
+            # The fixture also publishes independent racket/LiDAR joint states.
+            wheel_states = [msg for msg in joints if expected.intersection(msg.name)]
+            assert wheel_states and all(set(msg.name) == expected for msg in wheel_states)
+            assert not any(name.endswith('_steer_joint') for msg in joints for name in msg.name)
+            assert any(len(msg.velocity) == 4 and max(abs(v) for v in msg.velocity) > 1
+                       for msg in wheel_states)
+            assert all(abs(v) <= 40.000001 for msg in wheel_states for v in msg.velocity)
             service('mono_fixture/visible', False)
             spin(1.2)
             assert not states[-1]['valid']

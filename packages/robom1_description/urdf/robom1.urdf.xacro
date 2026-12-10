@@ -1,5 +1,7 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robom1">
+  <xacro:arg name="drive_model" default="swerve"/>
+  <xacro:property name="is_omni" value="${'$(arg drive_model)' == 'omni'}"/>
   <xacro:arg name="camera_pitch" default="0.0"/>
   <xacro:arg name="wheelbase" default="0.52"/>
   <xacro:arg name="track" default="0.48"/>
@@ -37,14 +39,34 @@
   <link name="base_footprint"/>
   <xacro:box_link name="base_link" size="0.64 0.44 0.16" mass="18.0" color="blue"/>
   <joint name="base_joint" type="fixed"><parent link="base_footprint"/><child link="base_link"/><origin xyz="0 0 0.22"/></joint>
-  <xacro:macro name="wheel" params="name x y">
+  <xacro:macro name="wheel" params="name x y angle">
     <xacro:box_link name="${name}_steer_link" size="0.06 0.06 0.06" mass="0.3" color="orange"/>
-    <joint name="${name}_steer_joint" type="continuous">
-      <parent link="base_link"/><child link="${name}_steer_link"/>
-      <origin xyz="${x} ${y} ${wr-0.22}"/><axis xyz="0 0 1"/><limit effort="20" velocity="4"/>
-    </joint>
+    <xacro:if value="${is_omni}">
+      <!-- Fixed mounting. Local +x is the driven direction, +y is the axle. -->
+      <joint name="${name}_steer_joint" type="fixed">
+        <parent link="base_link"/><child link="${name}_steer_link"/>
+        <origin xyz="${x} ${y} ${wr-0.22}" rpy="0 0 ${angle}"/>
+      </joint>
+    </xacro:if>
+    <xacro:unless value="${is_omni}">
+      <joint name="${name}_steer_joint" type="continuous">
+        <parent link="base_link"/><child link="${name}_steer_link"/>
+        <origin xyz="${x} ${y} ${wr-0.22}"/><axis xyz="0 0 1"/><limit effort="20" velocity="4"/>
+      </joint>
+    </xacro:unless>
     <link name="${name}_wheel_link">
       <visual><origin rpy="${pi/2} 0 0"/><geometry><cylinder radius="${wr}" length="0.045"/></geometry><material name="black"/></visual>
+      <xacro:if value="${is_omni}">
+        <xacro:macro name="roller_visual" params="a">
+          <visual><origin xyz="${0.86*wr*cos(a)} 0 ${0.86*wr*sin(a)}" rpy="0 ${pi/2-a} 0"/>
+            <geometry><cylinder radius="${0.14*wr}" length="0.05"/></geometry><material name="silver"/>
+          </visual>
+        </xacro:macro>
+        <xacro:roller_visual a="0"/><xacro:roller_visual a="${pi/4}"/>
+        <xacro:roller_visual a="${pi/2}"/><xacro:roller_visual a="${3*pi/4}"/>
+        <xacro:roller_visual a="${pi}"/><xacro:roller_visual a="${5*pi/4}"/>
+        <xacro:roller_visual a="${3*pi/2}"/><xacro:roller_visual a="${7*pi/4}"/>
+      </xacro:if>
       <collision><origin rpy="${pi/2} 0 0"/><geometry><cylinder radius="${wr}" length="0.045"/></geometry></collision>
       <inertial><mass value="0.5"/><inertia ixx="${0.5*(3*wr*wr+0.045*0.045)/12}" ixy="0" ixz="0"
         iyy="${0.5*wr*wr/2}" iyz="0" izz="${0.5*(3*wr*wr+0.045*0.045)/12}"/></inertial>
@@ -52,10 +74,10 @@
     <joint name="${name}_wheel_joint" type="continuous"><parent link="${name}_steer_link"/>
       <child link="${name}_wheel_link"/><axis xyz="0 1 0"/><limit effort="20" velocity="40"/></joint>
   </xacro:macro>
-  <xacro:wheel name="front_left" x="${wb/2}" y="${tw/2}"/>
-  <xacro:wheel name="front_right" x="${wb/2}" y="${-tw/2}"/>
-  <xacro:wheel name="rear_left" x="${-wb/2}" y="${tw/2}"/>
-  <xacro:wheel name="rear_right" x="${-wb/2}" y="${-tw/2}"/>
+  <xacro:wheel angle="${3*pi/4}" name="front_left" x="${wb/2}" y="${tw/2}"/>
+  <xacro:wheel angle="${pi/4}" name="front_right" x="${wb/2}" y="${-tw/2}"/>
+  <xacro:wheel angle="${-3*pi/4}" name="rear_left" x="${-wb/2}" y="${tw/2}"/>
+  <xacro:wheel angle="${-pi/4}" name="rear_right" x="${-wb/2}" y="${-tw/2}"/>
   <xacro:box_link name="mast_link" size="0.05 0.05 0.7" mass="1.0" color="silver"/>
   <joint name="mast_joint" type="fixed"><parent link="base_link"/><child link="mast_link"/><origin xyz="0 0 0.43"/></joint>
   <!-- Absolute sensor positions: camera (0.12,0,1.0), lidar (0.18,0,0.90). -->

@@ -20,7 +20,7 @@ case "${1:-shell}" in
     ;;
   camera-gui) bash "$repo_dir/scripts/foxy.sh" gui --mono-camera capture:=true debug:=true "${@:2}" ;;
   throw-again) docker exec robominton-mono-throw /usr/local/bin/robominton-entrypoint ros2 service call /mono_fixture/throw std_srvs/srv/Trigger "{}" ;;
-  throw-gui) MONO_THROW_CONTAINER=robominton-mono-throw bash "$repo_dir/scripts/foxy.sh" chase-gui motion:=throw camera_pitch:=0.6 camera_focal:=280.0 "${@:2}" ;;
+  throw-gui) MONO_THROW_CONTAINER=robominton-mono-throw bash "$repo_dir/scripts/foxy.sh" chase-gui motion:=throw camera_pitch:=0.6 camera_focal:=250.0 throw_time_scale:=0.15 "${@:2}" ;;
   throw-smoke) docker compose run --rm foxy python3 /ws/src/Robominton2026/scripts/mono_throw_smoke_test.py ;;
   chase-smoke) docker compose run --rm foxy python3 /ws/src/Robominton2026/scripts/mono_chase_smoke_test.py ;;
   chase) docker compose run --rm -T foxy ros2 launch --noninteractive robom1_mono_chase sim.launch.py rviz:=false "${@:2}" ;;

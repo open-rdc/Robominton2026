@@ -29,6 +29,9 @@ class CameraFixture(Node):
         self.encoding = self.declare_parameter('encoding', 'bgr8').value
         self.camera_pitch = float(self.declare_parameter('camera_pitch', 0.).value)
         self.focal = float(self.declare_parameter('camera_focal', 500.).value)
+        self.throw_time_scale = float(self.declare_parameter('throw_time_scale', 1.).value)
+        if not math.isfinite(self.throw_time_scale) or not 0 < self.throw_time_scale <= 1:
+            raise ValueError('throw_time_scale must be finite and in (0, 1]')
         self.throw_delay = float(self.declare_parameter('throw_delay', 3.).value)
         self.throw_offset = np.asarray(self.declare_parameter('throw_position', [2., .6, 1.]).value)
         self.throw_velocity_local = np.asarray(self.declare_parameter('throw_velocity', [-.6, -.05, 1.5]).value)
@@ -99,9 +102,9 @@ class CameraFixture(Node):
                 self.reset_throw(self.throw_delay)
             elapsed = now.nanoseconds*1e-9-self.throw_started
             target, landed, landing_time = thrown_ball(
-                self.throw_origin, self.throw_velocity, elapsed, self.diameter/2)
+                self.throw_origin, self.throw_velocity, elapsed, self.diameter/2, time_scale=self.throw_time_scale)
             self.throw_pub.publish(String(data=json.dumps(dict(
-                elapsed_s=elapsed, landed=bool(landed), phase=('waiting' if elapsed < 0 else ('landed' if landed else 'flight')), landing_time_s=landing_time))))
+                elapsed_s=elapsed, landed=bool(landed), phase=('waiting' if elapsed < 0 else ('landed' if landed else 'flight')), landing_time_s=landing_time, time_scale=self.throw_time_scale))))
             if not self.history or np.linalg.norm(target-self.history[-1]) > .005:
                 self.history.append(target.copy())
         stamp = now.to_msg()
@@ -131,6 +134,7 @@ class CameraFixture(Node):
             label.pose.position = Point(x=float(target[0]), y=float(target[1]), z=float(target[2]+.18))
             label.color.r = label.color.g = label.color.b = label.color.a = 1.
             label.text = ('THROW IN {:.1f}s'.format(-elapsed) if elapsed < 0 else ('LANDED' if landed else 'IN FLIGHT'))
+            label.text += ' (ball speed x{:.2f})'.format(self.throw_time_scale)
             self.marker_pub.publish(label)
         joints = JointState()
         joints.header.stamp = stamp
