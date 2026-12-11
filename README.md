@@ -210,3 +210,5 @@ ros2 launch robom1_bringup sim.launch.py impact_demo:=true
 寸法・車輪速度の設定と再現範囲は [単眼追従の説明](docs/monocular_chase.md#100mmオムニホイールの台車モデル) を参照してください。
 
 実Webカメラの認識・距離表示・JSON APIは [Jetson実カメラの手順](docs/jetson_ball_camera.md) を参照してください。
+
+YOLOによるボール専用モデルの検証は [YOLO実カメラ手順](docs/yolo_ball_camera.md) を参照してください（`dev/yolo-ball-detection`）。

@@ -1,0 +1,5 @@
+# CPU baseline for Python 3.8+; Jetson CUDA runtime must match JetPack.
+numpy>=1.21,<2
+onnxruntime==1.17.3
+PyYAML>=5.3
+# OpenCV comes from Ubuntu python3-opencv via --system-site-packages.

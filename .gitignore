@@ -12,3 +12,7 @@ __pycache__/
 !.env.example
 .Xauthority
 *.xauth
+
+# Optional YOLO runtime and downloaded model artifacts
+.venv-yolo/
+models/

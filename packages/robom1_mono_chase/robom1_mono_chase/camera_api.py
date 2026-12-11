@@ -32,13 +32,14 @@ def load_calibration(filename):
 class BallCamera:
     """Reusable Python interface. snapshot() never returns an old position as valid."""
     def __init__(self, calibration, diameter=.05, color='white', threshold=180,
-                 stale_after=.3, required=3):
+                 stale_after=.3, required=3, detector=None):
         if not math.isfinite(diameter) or diameter <= 0 or not 0 <= threshold <= 255:
             raise ValueError('Invalid diameter/threshold')
         if not math.isfinite(stale_after) or stale_after <= 0 or required < 1:
             raise ValueError('Invalid freshness/observation settings')
         self.calibration, self.diameter, self.color = calibration, diameter, color
         self.threshold, self.stale_after, self.required = threshold, stale_after, required
+        self.detector = detector
         self.lock = threading.Lock()
         self.previous = None
         self.consecutive = self.sequence = 0
@@ -48,9 +49,9 @@ class BallCamera:
                            range_m=None, depth_m=None, detection=None)
         self.frame = None
 
-    def process(self, image, capture_time=None):
+    def process(self, image, capture_time=None, capture_monotonic=None, source_fps=None):
         started = time.perf_counter()
-        mono = time.monotonic()
+        mono = time.monotonic() if capture_monotonic is None else capture_monotonic
         capture_time = time.time() if capture_time is None else capture_time
         c = self.calibration
         if image.shape[:2] != (c['height'], c['width']):
@@ -58,8 +59,12 @@ class BallCamera:
             return
         if self.last_monotonic is not None and mono-self.last_monotonic > self.stale_after:
             self.consecutive, self.previous = 0, None
-        ball = detect_ball(image, self.previous, max_diameter=max(image.shape[:2]),
-                           color=self.color, threshold=self.threshold)
+        metadata = dict(backend='opencv_threshold', diameter_method='contour_pixel_coverage')
+        if self.detector is None:
+            ball = detect_ball(image, self.previous, max_diameter=max(image.shape[:2]),
+                               color=self.color, threshold=self.threshold)
+        else:
+            ball, metadata = self.detector(image, self.previous)
         self.previous = ball
         self.consecutive = self.consecutive+1 if ball else 0
         position = None
@@ -90,8 +95,9 @@ class BallCamera:
                       position_m=position, depth_m=(position['z'] if position else None),
                       range_m=(float(np.linalg.norm(list(position.values()))) if position else None),
                       detection=(dict(u_px=ball.u, v_px=ball.v, diameter_px=ball.diameter) if ball else None),
-                      processing_ms=(time.perf_counter()-started)*1000, capture_fps=fps,
-                      ball_diameter_m=self.diameter, calibration_kind=c['kind'])
+                      processing_ms=(time.perf_counter()-started)*1000,
+                      capture_fps=(source_fps if source_fps is not None else fps), processed_fps=fps,
+                      ball_diameter_m=self.diameter, calibration_kind=c['kind'], detector=metadata)
         with self.lock:
             self.result, self.last_monotonic, self.frame = result, mono, image
 
@@ -119,6 +125,9 @@ class BallCamera:
         result = self.snapshot()
         ball = result.get('detection')
         if ball:
+            bbox = result.get('detector', {}).get('bbox_xyxy')
+            if bbox:
+                cv2.rectangle(image, (round(bbox[0]),round(bbox[1])), (round(bbox[2]),round(bbox[3])), (0,255,0), 2)
             cv2.circle(image, (round(ball['u_px']), round(ball['v_px'])),
                        round(ball['diameter_px']/2), (0, 255, 0), 2)
         text = result['reason']
@@ -187,7 +196,7 @@ def open_camera(args, width, height):
     return capture
 
 
-def quick_calibrate(args):
+def quick_calibrate(args, detector=None):
     if not args.output or not math.isfinite(args.calibrate_distance) or args.calibrate_distance <= 0:
         raise ValueError('--output and a positive --calibrate-distance are required')
     destination = Path(args.output)
@@ -204,8 +213,9 @@ def quick_calibrate(args):
                 continue
             if image.shape[:2] != (args.height, args.width):
                 raise ValueError('Requested resolution not delivered')
-            ball = detect_ball(image, color=args.color, threshold=args.threshold,
-                               max_diameter=max(args.width, args.height))
+            ball = (detect_ball(image, color=args.color, threshold=args.threshold,
+                                max_diameter=max(args.width, args.height)) if detector is None
+                    else detector(image)[0])
             if ball and abs(ball.u-args.width/2) < args.width*.12 and abs(ball.v-args.height/2) < args.height*.12:
                 samples.append(ball.diameter)
         if len(samples) < 45 or np.std(samples)/np.mean(samples) > .1:
@@ -216,7 +226,7 @@ def quick_calibrate(args):
     k = [focal, 0., args.width/2, 0., focal, args.height/2, 0., 0., 1.]
     data = dict(image_width=args.width, image_height=args.height,
                 camera_name='single_distance_approx', calibration_type='single_distance_approx',
-                calibration_distance_m=args.calibrate_distance, ball_diameter_m=args.diameter,
+                calibration_distance_m=args.calibrate_distance, ball_diameter_m=args.diameter, detector_backend=getattr(args,'detector','opencv'),
                 distortion_model='plumb_bob', camera_matrix=dict(rows=3, cols=3, data=k),
                 distortion_coefficients=dict(rows=1, cols=5, data=[0.]*5),
                 rectification_matrix=dict(rows=3, cols=3, data=[1.,0.,0.,0.,1.,0.,0.,0.,1.]),
@@ -229,6 +239,14 @@ def quick_calibrate(args):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--detector', choices=['opencv','yolo'], default='opencv')
+    parser.add_argument('--model', default='models/tennis_ball.onnx')
+    parser.add_argument('--yolo-confidence', type=float, default=.25)
+    parser.add_argument('--yolo-classes', help='Comma-separated IDs. Default: named ball classes from metadata')
+    parser.add_argument('--inference-device', choices=['cpu','cuda'], default='cpu')
+    parser.add_argument('--yolo-imgsz', type=int, default=640)
+    parser.add_argument('--yolo-threads', type=int, default=2)
+    parser.add_argument('--stale-after', type=float, default=.3)
     parser.add_argument('--device', default='/dev/video0')
     parser.add_argument('--calibration')
     parser.add_argument('--preview-only', action='store_true', help='Show detections without distance before calibration')
@@ -249,34 +267,72 @@ def main(argv=None):
     if args.width <= 0 or args.height <= 0 or not 0 <= args.threshold <= 255:
         parser.error('Invalid resolution or threshold')
     cv2.setNumThreads(1)
+    detector = None
+    if args.detector == 'yolo':
+        from .yolo_detector import YoloDetector
+        classes = None if args.yolo_classes is None else [int(v) for v in args.yolo_classes.split(',')]
+        detector = YoloDetector(args.model, args.yolo_confidence, classes, args.inference_device, args.yolo_threads, args.yolo_imgsz)
     if args.calibrate_distance is not None:
-        quick_calibrate(args)
+        quick_calibrate(args, detector)
         return
     if not args.calibration and not args.preview_only:
         parser.error('--calibration is required (or use --calibrate-distance first)')
     calibration = (dict(width=args.width, height=args.height, kind='uncalibrated')
                    if args.preview_only else load_calibration(args.calibration))
-    camera = BallCamera(calibration, args.diameter, args.color, args.threshold)
+    camera = BallCamera(calibration, args.diameter, args.color, args.threshold,
+                        stale_after=args.stale_after, detector=detector)
     capture = open_camera(args, calibration['width'], calibration['height'])
     stop = threading.Event()
-    def worker():
+    condition = threading.Condition()
+    latest = [None]
+    def capture_worker():
+        sequence = 0
+        previous_read = None
         try:
             while not stop.is_set():
                 ok, image = capture.read()
                 if not ok:
                     camera.invalidate('camera_read_failed')
+                    with condition:
+                        latest[0] = None
                     stop.wait(.05)
                     continue
-                camera.process(image, time.time())
+                sequence += 1
+                read_time = time.monotonic()
+                source_fps = None if previous_read is None else 1/max(read_time-previous_read,1e-9)
+                previous_read = read_time
+                packet = (sequence, image, time.time(), read_time, source_fps)
+                with condition:
+                    latest[0] = packet
+                    condition.notify()
         except Exception as error:
             camera.invalidate('capture_error: '+str(error))
         finally:
+            stop.set()
+            with condition:
+                condition.notify_all()
             capture.release()
+    def worker():
+        previous_sequence = None
+        try:
+            while not stop.is_set():
+                with condition:
+                    condition.wait_for(lambda: stop.is_set() or latest[0] is not None and latest[0][0] != previous_sequence, timeout=.2)
+                    packet = latest[0]
+                if packet is None or packet[0] == previous_sequence:
+                    continue
+                previous_sequence, image, stamp, monotonic_stamp, source_fps = packet
+                camera.process(image, stamp, monotonic_stamp, source_fps)
+        except Exception as error:
+            camera.invalidate('inference_error: '+str(error))
+            stop.set()
     server = None
-    thread = None
+    thread = capture_thread = None
     try:
         server = ThreadingHTTPServer((args.host, args.port), handler_for(camera))
         server.daemon_threads = True
+        capture_thread = threading.Thread(target=capture_worker, daemon=True)
+        capture_thread.start()
         thread = threading.Thread(target=worker, daemon=True)
         thread.start()
         print('Open http://{}:{} / calibration={}'.format(args.host, args.port, calibration['kind']), flush=True)
@@ -287,8 +343,12 @@ def main(argv=None):
         stop.set()
         if server:
             server.server_close()
+        with condition:
+            condition.notify_all()
         if thread is not None:
             thread.join(timeout=1.)
+        if capture_thread is not None:
+            capture_thread.join(timeout=1.)
         else:
             capture.release()
 
