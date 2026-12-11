@@ -14,5 +14,7 @@ setup(name=name, version='0.1.0', packages=[name],
       tests_require=['pytest'], entry_points={'console_scripts': [
           'mono_chase = robom1_mono_chase.node:main',
           'camera_fixture = robom1_mono_chase.fixture:main',
+          'world_detection_bridge = robom1_mono_chase.world_bridge:main',
+          'world_camera_api = robom1_mono_chase.world_api:main',
           'ball_camera_api = robom1_mono_chase.camera_api:main',
           'usb_camera = robom1_mono_chase.usb_camera:main']})
