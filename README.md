@@ -217,4 +217,4 @@ YOLOによるボール専用モデルの検証は [YOLO実カメラ手順](docs/
 
 OpenCV・ボール専用YOLO・Florence-2の同一sim画像比較は [実測レポート](reports/recognition_comparison/README.md) を参照してください。
 
-リアルタイム認識から追跡・台車接近までの構成は [ロボットとシステムの説明図](docs/ball_chase_system.md) を参照してください。
+リアルタイム認識から追跡・台車接近までの構成は [RVizの実画面とシステム構成](docs/ball_chase_system.md) を参照してください。

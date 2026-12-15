@@ -23,8 +23,10 @@ def launch_nodes(context):
                 for key in ['wheelbase', 'track', 'wheel_radius', 'max_wheel_speed']}
     if not all(math.isfinite(v) and v > 0 for v in geometry.values()):
         raise ValueError('Wheel geometry and speed limit must be positive and finite')
+    rviz_config = LaunchConfiguration('rviz_config').perform(context) or str(share/'rviz'/'chase.rviz')
     robot = xacro.process_file(str(description/'urdf'/'robom1.urdf.xacro'),
                               mappings={'camera_pitch': str(pitch), 'drive_model': 'omni',
+                                        'show_racket': LaunchConfiguration('show_racket').perform(context),
                                         **{k: str(v) for k, v in geometry.items() if k != 'max_wheel_speed'}}).toxml()
     return [
         Node(package='robot_state_publisher', executable='robot_state_publisher',
@@ -36,19 +38,22 @@ def launch_nodes(context):
         Node(package='robom1_mono_chase', executable='camera_fixture',
              parameters=[{'motion': LaunchConfiguration('motion'), 'encoding': LaunchConfiguration('encoding'),
                           'ball_diameter': .05, 'camera_pitch': pitch, 'camera_focal': focal,
+                          'show_racket': ParameterValue(LaunchConfiguration('show_racket'), value_type=bool),
                           'throw_time_scale': ParameterValue(LaunchConfiguration('throw_time_scale'), value_type=float)}], output='screen'),
         Node(package='robom1_mono_chase', executable='mono_chase',
              parameters=[str(share/'config'/'chase.yaml'),
                          {'enable_motion': ParameterValue(LaunchConfiguration('enable_motion'), value_type=bool),
                           'publish_debug': ParameterValue(LaunchConfiguration('debug'), value_type=bool)}], output='screen'),
         Node(package='rviz2', executable='rviz2', condition=IfCondition(LaunchConfiguration('rviz')),
-             arguments=['-d', str(share/'rviz'/'chase.rviz')], output='screen'),
+             arguments=['-d', rviz_config], output='screen'),
     ]
 
 
 def generate_launch_description():
     return LaunchDescription([
         DeclareLaunchArgument('rviz', default_value='true', choices=['true', 'false']),
+        DeclareLaunchArgument('show_racket', default_value='true', choices=['true','false']),
+        DeclareLaunchArgument('rviz_config', default_value='', description='Optional RViz config path.'),
         DeclareLaunchArgument('debug', default_value='false', choices=['true', 'false']),
         DeclareLaunchArgument('encoding', default_value='bgr8', choices=['bgr8', 'rgb8', 'mono8']),
         DeclareLaunchArgument('motion', default_value='fixed', choices=['fixed', 'oscillate', 'throw']),

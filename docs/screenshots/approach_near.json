@@ -1,0 +1,43 @@
+{
+  "timestamp_unix_s": 1797304545.6856978,
+  "robot_xy_m": [
+    2.111701454004571,
+    0.3334983629677964
+  ],
+  "ball_xyz_m": [
+    3.0,
+    0.6,
+    1.0
+  ],
+  "estimated_xyz_m": [
+    3.050245722447554,
+    0.6152560564011271,
+    1.0000000000000002
+  ],
+  "horizontal_distance_m": 0.9274143784514223,
+  "speed_mps": 0.46392817685276394,
+  "status": {
+    "valid": true,
+    "motion_enabled": true,
+    "state": "approaching",
+    "frames": 2961,
+    "detections": 2902,
+    "distance_m": 0.9988452072906925,
+    "diameter_px": 29.0,
+    "optical_depth_m": 0.8620689655172414,
+    "processing_ms": 37.64417101047002,
+    "observation_age_s": 0.08446478843688965
+  },
+  "camera_stamp_unix_s": 1797304545.5950775,
+  "screenshot_filename": "approach_near.png",
+  "capture_started_unix_s": 1797304545.6896589,
+  "capture_finished_unix_s": 1797304545.7414234,
+  "screen_bbox": [
+    120,
+    137,
+    1920,
+    1237
+  ],
+  "source": "Native X11 capture of live RViz including its camera Image display; no compositing",
+  "screenshot_sha256": "d27e6c324aa00373757f517571a88d0e197eb2889d815e21f3cac9787161f719"
+}

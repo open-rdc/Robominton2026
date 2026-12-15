@@ -1,5 +1,6 @@
 <?xml version="1.0"?>
 <robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="robom1">
+  <xacro:arg name="show_racket" default="true"/>
   <xacro:arg name="drive_model" default="swerve"/>
   <xacro:property name="is_omni" value="${'$(arg drive_model)' == 'omni'}"/>
   <xacro:arg name="camera_pitch" default="0.0"/>
@@ -91,6 +92,7 @@
     <origin xyz="0.18 0 0.68"/><axis xyz="0 -1 0"/>
     <limit lower="-0.6" upper="1.2" effort="4" velocity="1.5"/>
   </joint>
+  <xacro:if value="$(arg show_racket)">
   <!-- Grip-end pivot: local +z points from grip to head. Positive +y pitch
        sweeps the head forward (+x), then down through the follow-through. -->
   <link name="racket_handle_link">
@@ -110,4 +112,5 @@
     <xacro:box_inertia mass="0.08" x="${racket_thickness}" y="${2*float(racket_radius)}" z="${2*float(racket_radius)}"/>
   </link>
   <joint name="racket_head_joint" type="fixed"><parent link="racket_handle_link"/><child link="racket_head_link"/><origin xyz="0 0 ${racket_reach}"/></joint>
+  </xacro:if>
 </robot>

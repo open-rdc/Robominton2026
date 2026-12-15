@@ -22,3 +22,13 @@ def test_fixed_omni_geometry_and_legacy_swerve():
             assert abs(float(wheel.find('collision/geometry/cylinder').attrib['radius'])-radius) < 1e-12
             axle = root.find("joint[@name='"+name+"_wheel_joint']/axis")
             assert axle.attrib['xyz'] == '0 1 0'
+
+
+def test_racket_can_be_omitted_for_camera_capture():
+    path = Path(get_package_share_directory('robom1_description'))/'urdf'/'robom1.urdf.xacro'
+    root = ET.fromstring(xacro.process_file(str(path), mappings={
+        'drive_model':'omni','wheel_radius':'0.05','show_racket':'false'}).toxml())
+    assert root.find("link[@name='camera_link']") is not None
+    assert root.find("link[@name='racket_handle_link']") is None
+    assert root.find("link[@name='racket_head_link']") is None
+    assert root.find("joint[@name='racket_swing_joint']") is None

@@ -26,6 +26,7 @@ class CameraFixture(Node):
     def __init__(self):
         super().__init__('mono_camera_fixture')
         self.diameter = float(self.declare_parameter('ball_diameter', .05).value)
+        self.show_racket = bool(self.declare_parameter('show_racket', True).value)
         self.motion = self.declare_parameter('motion', 'fixed').value
         self.encoding = self.declare_parameter('encoding', 'bgr8').value
         self.camera_pitch = float(self.declare_parameter('camera_pitch', 0.).value)
@@ -139,7 +140,9 @@ class CameraFixture(Node):
             self.marker_pub.publish(label)
         joints = JointState()
         joints.header.stamp = stamp
-        joints.name, joints.position = ['lidar_pitch_joint', 'racket_swing_joint'], [0., -.35]
+        joints.name, joints.position = ['lidar_pitch_joint'], [0.]
+        if self.show_racket:
+            joints.name.append('racket_swing_joint'); joints.position.append(-.35)
         self.joint_pub.publish(joints)
         if not self.publish_images:
             return
