@@ -1,0 +1,5802 @@
+[
+  {
+    "backend": "opencv",
+    "id": "ideal_000",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.9448303234768803,
+    "processing_ms": 0.18553600239101797,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.014445534582969339,
+    "predicted_box": [
+      377.5,
+      222.5,
+      412.5,
+      257.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_001",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.9448303234768803,
+    "processing_ms": 0.196335997316055,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.014285714285714568,
+    "predicted_box": [
+      302.5,
+      222.5,
+      337.5,
+      257.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_002",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.9448303234768803,
+    "processing_ms": 0.204948999453336,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.014445534582969339,
+    "predicted_box": [
+      227.5,
+      222.5,
+      262.5,
+      257.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_003",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.9238168526356291,
+    "processing_ms": 0.20327999664004892,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 1.1443916996305594e-16,
+    "predicted_box": [
+      382.5,
+      227.5,
+      407.5,
+      252.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_004",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.9238168526356291,
+    "processing_ms": 0.20630500512197614,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.0,
+    "predicted_box": [
+      307.5,
+      227.5,
+      332.5,
+      252.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_005",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.9238168526356291,
+    "processing_ms": 0.19964500097557902,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 1.1443916996305594e-16,
+    "predicted_box": [
+      232.5,
+      227.5,
+      257.5,
+      252.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_006",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.859697386519945,
+    "processing_ms": 0.1995210041059181,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.07778364775444851,
+    "predicted_box": [
+      388.5,
+      233.5,
+      401.5,
+      246.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_007",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.859697386519945,
+    "processing_ms": 0.20542199490591884,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.0769230769230771,
+    "predicted_box": [
+      313.5,
+      233.5,
+      326.5,
+      246.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_008",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.859697386519945,
+    "processing_ms": 0.1959670044016093,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.07778364775444851,
+    "predicted_box": [
+      238.5,
+      233.5,
+      251.5,
+      246.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_009",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.19508600234985352,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.22470831573507347,
+    "predicted_box": [
+      390.5,
+      235.5,
+      399.5,
+      244.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_010",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.20258300355635583,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.22222222222222232,
+    "predicted_box": [
+      315.5,
+      235.5,
+      324.5,
+      244.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_011",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.20052999025210738,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.22470831573507347,
+    "predicted_box": [
+      240.5,
+      235.5,
+      249.5,
+      244.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_012",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.757847533632287,
+    "processing_ms": 0.19912200514227152,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.4333660374890694,
+    "predicted_box": [
+      391.5,
+      236.5,
+      398.5,
+      243.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_013",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.757847533632287,
+    "processing_ms": 0.198990004719235,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.4285714285714284,
+    "predicted_box": [
+      316.5,
+      236.5,
+      323.5,
+      243.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_014",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.757847533632287,
+    "processing_ms": 0.19757699919864535,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.4333660374890694,
+    "predicted_box": [
+      241.5,
+      236.5,
+      248.5,
+      243.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_015",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.680672268907563,
+    "processing_ms": 0.21282299712765962,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 2.7012892057857038e-15,
+    "predicted_box": [
+      392.5,
+      237.5,
+      397.5,
+      242.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_016",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.680672268907563,
+    "processing_ms": 0.19710800552275032,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.0,
+    "predicted_box": [
+      317.5,
+      237.5,
+      322.5,
+      242.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "ideal_017",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.680672268907563,
+    "processing_ms": 0.20097500237170607,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 2.7012892057857038e-15,
+    "predicted_box": [
+      242.5,
+      237.5,
+      247.5,
+      242.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "dim_018",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.1978979998966679,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "dim_019",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.1847649982664734,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "dim_020",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18959799490403384,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "dim_021",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.19004101341124624,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "dim_022",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18922799790743738,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "dim_023",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18930301303043962,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "blur_024",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.7744,
+    "processing_ms": 0.20162700093351305,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.13653398450795978,
+    "predicted_box": [
+      284.0,
+      229.0,
+      306.0,
+      251.0
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "blur_025",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6782006920415224,
+    "processing_ms": 0.20581299031618983,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.28607120563572586,
+    "predicted_box": [
+      288.0,
+      233.0,
+      302.0,
+      247.0
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "blur_026",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.591715976331361,
+    "processing_ms": 0.19561400404199958,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.5006246098625201,
+    "predicted_box": [
+      290.0,
+      235.0,
+      300.0,
+      245.0
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "blur_027",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.30864197530864196,
+    "processing_ms": 0.20233400573488325,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      292.5,
+      237.5,
+      297.5,
+      242.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "blur_028",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18415800877846777,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "blur_029",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18551800167188048,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "distractor_030",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.20363100338727236,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      499.5,
+      299.5,
+      550.5,
+      350.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "distractor_031",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.19989001157227904,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      499.5,
+      299.5,
+      550.5,
+      350.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "distractor_032",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.19694000366143882,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      499.5,
+      299.5,
+      550.5,
+      350.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "distractor_033",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.20505199790932238,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      499.5,
+      299.5,
+      550.5,
+      350.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "distractor_034",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.20082699484191835,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      499.5,
+      299.5,
+      550.5,
+      350.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "distractor_035",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.1966580020962283,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      499.5,
+      299.5,
+      550.5,
+      350.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_036",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.19453599816188216,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.20653815541060858,
+    "predicted_box": [
+      218.5,
+      64.5,
+      227.5,
+      73.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_037",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.20126299932599068,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.12476353649269176,
+    "predicted_box": [
+      214.5,
+      50.5,
+      223.5,
+      59.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_038",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.2038100064964965,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.05942014144551888,
+    "predicted_box": [
+      211.5,
+      41.5,
+      220.5,
+      50.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_039",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.19855299615301192,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.02171985948791927,
+    "predicted_box": [
+      210.5,
+      40.5,
+      219.5,
+      49.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_040",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.19817899737972766,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.0017047093406105307,
+    "predicted_box": [
+      209.5,
+      45.5,
+      218.5,
+      54.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_041",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.2009759919019416,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.0057890833983924115,
+    "predicted_box": [
+      210.5,
+      57.5,
+      219.5,
+      66.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_042",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.2050949988188222,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.03258459609833515,
+    "predicted_box": [
+      212.5,
+      76.5,
+      221.5,
+      85.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_043",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.19987000268884003,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.07937478081284735,
+    "predicted_box": [
+      215.5,
+      101.5,
+      224.5,
+      110.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_044",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8050139275766016,
+    "processing_ms": 0.19943299412261695,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.14351917467173936,
+    "predicted_box": [
+      220.5,
+      130.5,
+      229.5,
+      139.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_045",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.757847533632287,
+    "processing_ms": 0.19562800298444927,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.2162031734891503,
+    "predicted_box": [
+      226.5,
+      163.5,
+      233.5,
+      170.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_046",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.757847533632287,
+    "processing_ms": 0.1953229948412627,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.11113294462289369,
+    "predicted_box": [
+      231.5,
+      196.5,
+      238.5,
+      203.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "throw_047",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.757847533632287,
+    "processing_ms": 0.20639300055336207,
+    "centre_error_px": 0.7071067811865476,
+    "position_error_m": 0.008944548218484026,
+    "predicted_box": [
+      237.5,
+      230.5,
+      244.5,
+      237.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_048",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18484699830878526,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_049",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.19811300444416702,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      239.5,
+      179.5,
+      280.5,
+      220.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_050",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18311500025447458,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_051",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18577300943434238,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_052",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.19666099979076535,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      239.5,
+      179.5,
+      280.5,
+      220.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_053",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18420199921820313,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_054",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.1839440083131194,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_055",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.1954620092874393,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      239.5,
+      179.5,
+      280.5,
+      220.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_056",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.1837860036175698,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_057",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18974600243382156,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_058",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.19384600454941392,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      239.5,
+      179.5,
+      280.5,
+      220.5
+    ],
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "opencv",
+    "id": "no_ball_059",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 0.18782500410452485,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "opencv_threshold"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_000",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 36.15925300982781,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_001",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 36.46501099865418,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_002",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 36.43610801373143,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_003",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 36.16100399813149,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_004",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 36.386915991897695,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_005",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 36.212289007380605,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_006",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.26884800521657,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_007",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.50860201357864,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_008",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.48976800811943,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_009",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.52080599183682,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_010",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.62193299876526,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_011",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.34204501193017,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_012",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.33066999807488,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_013",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.844012003508396,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_014",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.84851199411787,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_015",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.32228599942755,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_016",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.45396000845358,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "ideal_017",
+    "group": "ideal",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.322099007316865,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "dim_018",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.547644991311245,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "dim_019",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.58634000364691,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "dim_020",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.43795699079055,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "dim_021",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.48626499832608,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "dim_022",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.42257500521373,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "dim_023",
+    "group": "dim",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.43667300255038,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "blur_024",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.551114997360855,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "blur_025",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.44985699409153,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "blur_026",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.69297699141316,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "blur_027",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.44249200785998,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "blur_028",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.22740400512703,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "blur_029",
+    "group": "blur",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.61106199049391,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "distractor_030",
+    "group": "distractor",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.61139199882746,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "distractor_031",
+    "group": "distractor",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.51198499917518,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "distractor_032",
+    "group": "distractor",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.56992000085302,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "distractor_033",
+    "group": "distractor",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.671029007062316,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "distractor_034",
+    "group": "distractor",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.89740399911534,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "distractor_035",
+    "group": "distractor",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.9121560031781,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_036",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.47199399326928,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_037",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.36728001199663,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_038",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.50327899574768,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_039",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.66052699170541,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_040",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.580316005507484,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_041",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.74516600929201,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_042",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.49957799259573,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_043",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.511331996531226,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_044",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.545083999750204,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_045",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.34482899704017,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_046",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.38750200823415,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "throw_047",
+    "group": "throw",
+    "positive": true,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.588446000474505,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_048",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.63811900676228,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_049",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.72024100867566,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_050",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.377214997424744,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_051",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.63085000496358,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_052",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.46693098905962,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_053",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.36161700321827,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_054",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.56443899287842,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_055",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.77799700724427,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_056",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.533428002963774,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_057",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 37.412158999359235,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_058",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 35.89209199708421,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "yolo",
+    "id": "no_ball_059",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": false,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 36.42745199613273,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": null,
+    "metadata": {
+      "backend": "yolo_onnx",
+      "model": "tennis_ball.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "input_size": [
+        640,
+        640
+      ],
+      "diameter_method": "yolo_bbox_mean"
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_000",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8969033025795456,
+    "processing_ms": 2031.510357002844,
+    "centre_error_px": 0.22090744165473358,
+    "position_error_m": 0.023782650633115483,
+    "predicted_box": [
+      377.2799987792969,
+      222.0,
+      413.7599792480469,
+      259.44000244140625
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        377.2799987792969,
+        222.0,
+        413.7599792480469,
+        259.44000244140625
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_589><loc_462><loc_646><loc_540></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            377.2799987792969,
+            222.0,
+            413.7599792480469,
+            259.44000244140625
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_001",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.9085509066605046,
+    "processing_ms": 2031.586993005476,
+    "centre_error_px": 0.14142135630316396,
+    "position_error_m": 0.01920305743465908,
+    "predicted_box": [
+      302.3999938964844,
+      222.0,
+      338.8800048828125,
+      258.9599914550781
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        302.3999938964844,
+        222.0,
+        338.8800048828125,
+        258.9599914550781
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_472><loc_462><loc_529><loc_539></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            302.3999938964844,
+            222.0,
+            338.8800048828125,
+            258.9599914550781
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_002",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8814390965614504,
+    "processing_ms": 2036.0358379984973,
+    "centre_error_px": 0.6203103748280325,
+    "position_error_m": 0.029992682266632303,
+    "predicted_box": [
+      227.51998901367188,
+      222.0,
+      264.6399841308594,
+      259.44000244140625
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        227.51998901367188,
+        222.0,
+        264.6399841308594,
+        259.44000244140625
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_355><loc_462><loc_413><loc_540></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            227.51998901367188,
+            222.0,
+            264.6399841308594,
+            259.44000244140625
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_003",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.849834917867531,
+    "processing_ms": 2041.3698219927028,
+    "centre_error_px": 0.3405847706444153,
+    "position_error_m": 0.07883583459213941,
+    "predicted_box": [
+      382.3999938964844,
+      226.79998779296875,
+      409.2799987792969,
+      254.1599884033203
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        382.3999938964844,
+        226.79998779296875,
+        409.2799987792969,
+        254.1599884033203
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_597><loc_472><loc_639><loc_529></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            382.3999938964844,
+            226.79998779296875,
+            409.2799987792969,
+            254.1599884033203
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_004",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.849834917867531,
+    "processing_ms": 2036.012650001794,
+    "centre_error_px": 0.4604265576188711,
+    "position_error_m": 0.07819622607036587,
+    "predicted_box": [
+      307.5199890136719,
+      226.79998779296875,
+      334.3999938964844,
+      254.1599884033203
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        307.5199890136719,
+        226.79998779296875,
+        334.3999938964844,
+        254.1599884033203
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_480><loc_472><loc_522><loc_529></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            307.5199890136719,
+            226.79998779296875,
+            334.3999938964844,
+            254.1599884033203
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_005",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.8498354002877971,
+    "processing_ms": 2037.203777988907,
+    "centre_error_px": 0.5803393405373057,
+    "position_error_m": 0.07937018786682337,
+    "predicted_box": [
+      232.63999938964844,
+      226.79998779296875,
+      259.5199890136719,
+      254.1599884033203
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        232.63999938964844,
+        226.79998779296875,
+        259.5199890136719,
+        254.1599884033203
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_363><loc_472><loc_405><loc_529></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            232.63999938964844,
+            226.79998779296875,
+            259.5199890136719,
+            254.1599884033203
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_006",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6946096719264061,
+    "processing_ms": 2058.659376009018,
+    "centre_error_px": 0.3405843224455986,
+    "position_error_m": 0.40149362833653124,
+    "predicted_box": [
+      388.1600036621094,
+      232.55999755859375,
+      403.5199890136719,
+      248.39999389648438
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        388.1600036621094,
+        232.55999755859375,
+        403.5199890136719,
+        248.39999389648438
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_606><loc_484><loc_630><loc_517></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            388.1600036621094,
+            232.55999755859375,
+            403.5199890136719,
+            248.39999389648438
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_007",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.7715715937218777,
+    "processing_ms": 2047.1580200101016,
+    "centre_error_px": 0.5192373817000023,
+    "position_error_m": 0.3108178088208167,
+    "predicted_box": [
+      313.2799987792969,
+      232.55999755859375,
+      328.0,
+      247.4399871826172
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        313.2799987792969,
+        232.55999755859375,
+        328.0,
+        247.4399871826172
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_489><loc_484><loc_512><loc_515></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            313.2799987792969,
+            232.55999755859375,
+            328.0,
+            247.4399871826172
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_008",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.694608981893721,
+    "processing_ms": 2069.6349019999616,
+    "centre_error_px": 0.06325182607799078,
+    "position_error_m": 0.4020965789160596,
+    "predicted_box": [
+      237.75999450683594,
+      232.55999755859375,
+      253.1199951171875,
+      248.39999389648438
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        237.75999450683594,
+        232.55999755859375,
+        253.1199951171875,
+        248.39999389648438
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_371><loc_484><loc_395><loc_517></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            237.75999450683594,
+            232.55999755859375,
+            253.1199951171875,
+            248.39999389648438
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_009",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6103519182139066,
+    "processing_ms": 2038.4513960016193,
+    "centre_error_px": 0.39699237008840355,
+    "position_error_m": 0.8390167970681489,
+    "predicted_box": [
+      389.44000244140625,
+      234.47999572753906,
+      400.9599914550781,
+      246.0
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        389.44000244140625,
+        234.47999572753906,
+        400.9599914550781,
+        246.0
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_608><loc_488><loc_626><loc_512></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            389.44000244140625,
+            234.47999572753906,
+            400.9599914550781,
+            246.0
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_010",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5782274074642886,
+    "processing_ms": 2054.5525619963882,
+    "centre_error_px": 0.29529805273035964,
+    "position_error_m": 0.8885189096057122,
+    "predicted_box": [
+      314.55999755859375,
+      234.47999572753906,
+      326.7200012207031,
+      246.0
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        314.55999755859375,
+        234.47999572753906,
+        326.7200012207031,
+        246.0
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_491><loc_488><loc_510><loc_512></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            314.55999755859375,
+            234.47999572753906,
+            326.7200012207031,
+            246.0
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_011",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5550985170368846,
+    "processing_ms": 2061.258590008947,
+    "centre_error_px": 0.26076294694905133,
+    "position_error_m": 0.9413472481687609,
+    "predicted_box": [
+      239.67999267578125,
+      234.47999572753906,
+      251.83999633789062,
+      246.47999572753906
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        239.67999267578125,
+        234.47999572753906,
+        251.83999633789062,
+        246.47999572753906
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_374><loc_488><loc_393><loc_513></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            239.67999267578125,
+            234.47999572753906,
+            251.83999633789062,
+            246.47999572753906
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_012",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.4531403333129365,
+    "processing_ms": 2048.240743999486,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      390.0799865722656,
+      234.95999145507812,
+      400.3199768066406,
+      245.51998901367188
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        390.0799865722656,
+        234.95999145507812,
+        400.3199768066406,
+        245.51998901367188
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_609><loc_489><loc_625><loc_511></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            390.0799865722656,
+            234.95999145507812,
+            400.3199768066406,
+            245.51998901367188
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_013",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.47471824843748944,
+    "processing_ms": 2047.1081619907636,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      315.8399963378906,
+      235.4399871826172,
+      326.0799865722656,
+      245.51998901367188
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        315.8399963378906,
+        235.4399871826172,
+        326.0799865722656,
+        245.51998901367188
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_493><loc_490><loc_509><loc_511></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            315.8399963378906,
+            235.4399871826172,
+            326.0799865722656,
+            245.51998901367188
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_014",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.45313965808158374,
+    "processing_ms": 2024.4710219994886,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      240.3199920654297,
+      234.95999145507812,
+      250.55999755859375,
+      245.51998901367188
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        240.3199920654297,
+        234.95999145507812,
+        250.55999755859375,
+        245.51998901367188
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_375><loc_489><loc_391><loc_511></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            240.3199920654297,
+            234.95999145507812,
+            250.55999755859375,
+            245.51998901367188
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_015",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.32293766544655783,
+    "processing_ms": 2072.061788989231,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      390.7200012207031,
+      235.9199981689453,
+      399.67999267578125,
+      244.55999755859375
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        390.7200012207031,
+        235.9199981689453,
+        399.67999267578125,
+        244.55999755859375
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_610><loc_491><loc_624><loc_509></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            390.7200012207031,
+            235.9199981689453,
+            399.67999267578125,
+            244.55999755859375
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_016",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.34193382109726705,
+    "processing_ms": 2097.5289740017615,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      315.8399963378906,
+      235.9199981689453,
+      324.79998779296875,
+      244.0800018310547
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        315.8399963378906,
+        235.9199981689453,
+        324.79998779296875,
+        244.0800018310547
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_493><loc_491><loc_507><loc_508></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            315.8399963378906,
+            235.9199981689453,
+            324.79998779296875,
+            244.0800018310547
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "ideal_017",
+    "group": "ideal",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.3229371154874032,
+    "processing_ms": 2037.7666729909834,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      240.95999145507812,
+      235.9199981689453,
+      249.9199981689453,
+      244.55999755859375
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        240.95999145507812,
+        235.9199981689453,
+        249.9199981689453,
+        244.55999755859375
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_376><loc_491><loc_390><loc_509></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            240.95999145507812,
+            235.9199981689453,
+            249.9199981689453,
+            244.55999755859375
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "dim_018",
+    "group": "dim",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.849834917867531,
+    "processing_ms": 2036.2891289987601,
+    "centre_error_px": 0.5004003159630027,
+    "position_error_m": 0.07838753242857437,
+    "predicted_box": [
+      282.55999755859375,
+      226.79998779296875,
+      309.44000244140625,
+      254.1599884033203
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        282.55999755859375,
+        226.79998779296875,
+        309.44000244140625,
+        254.1599884033203
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_441><loc_472><loc_483><loc_529></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            282.55999755859375,
+            226.79998779296875,
+            309.44000244140625,
+            254.1599884033203
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "dim_019",
+    "group": "dim",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.7648414311660829,
+    "processing_ms": 2043.0195380031364,
+    "centre_error_px": 0.5004000109079649,
+    "position_error_m": 0.21440663793254777,
+    "predicted_box": [
+      286.3999938964844,
+      230.63999938964844,
+      305.6000061035156,
+      250.3199920654297
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        286.3999938964844,
+        230.63999938964844,
+        305.6000061035156,
+        250.3199920654297
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_447><loc_480><loc_477><loc_521></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            286.3999938964844,
+            230.63999938964844,
+            305.6000061035156,
+            250.3199920654297
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "dim_020",
+    "group": "dim",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6946096719264061,
+    "processing_ms": 2050.016491994029,
+    "centre_error_px": 0.14143646168427768,
+    "position_error_m": 0.3979937002896466,
+    "predicted_box": [
+      287.67999267578125,
+      232.55999755859375,
+      303.03997802734375,
+      248.39999389648438
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        287.67999267578125,
+        232.55999755859375,
+        303.03997802734375,
+        248.39999389648438
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_449><loc_484><loc_473><loc_517></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            287.67999267578125,
+            232.55999755859375,
+            303.03997802734375,
+            248.39999389648438
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "dim_021",
+    "group": "dim",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6103519182139066,
+    "processing_ms": 2054.515016003279,
+    "centre_error_px": 0.29529805273035964,
+    "position_error_m": 0.830977302710397,
+    "predicted_box": [
+      289.6000061035156,
+      234.47999572753906,
+      301.1199951171875,
+      246.0
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        289.6000061035156,
+        234.47999572753906,
+        301.1199951171875,
+        246.0
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_452><loc_488><loc_470><loc_512></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            289.6000061035156,
+            234.47999572753906,
+            301.1199951171875,
+            246.0
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "dim_022",
+    "group": "dim",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.47471824843748944,
+    "processing_ms": 2039.6978330099955,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      290.239990234375,
+      234.95999145507812,
+      300.47998046875,
+      245.0399932861328
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        290.239990234375,
+        234.95999145507812,
+        300.47998046875,
+        245.0399932861328
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_453><loc_489><loc_469><loc_510></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            290.239990234375,
+            234.95999145507812,
+            300.47998046875,
+            245.0399932861328
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "dim_023",
+    "group": "dim",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.32293766544655783,
+    "processing_ms": 2038.3646480040625,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      290.8800048828125,
+      235.9199981689453,
+      299.8399963378906,
+      244.55999755859375
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        290.8800048828125,
+        235.9199981689453,
+        299.8399963378906,
+        244.55999755859375
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_454><loc_491><loc_468><loc_509></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            290.8800048828125,
+            235.9199981689453,
+            299.8399963378906,
+            244.55999755859375
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "blur_024",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.7253136419384063,
+    "processing_ms": 2030.5732679989887,
+    "centre_error_px": 0.1811008952257984,
+    "position_error_m": 0.15337191436396752,
+    "predicted_box": [
+      279.3599853515625,
+      227.27999877929688,
+      312.0,
+      253.67999267578125
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        279.3599853515625,
+        227.27999877929688,
+        312.0,
+        253.67999267578125
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_436><loc_473><loc_487><loc_528></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            279.3599853515625,
+            227.27999877929688,
+            312.0,
+            253.67999267578125
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "blur_025",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6347868399835203,
+    "processing_ms": 2032.3513519979315,
+    "centre_error_px": 0.28424381005001104,
+    "position_error_m": 0.34310755698685763,
+    "predicted_box": [
+      283.1999816894531,
+      231.59999084472656,
+      308.1600036621094,
+      249.83999633789062
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        283.1999816894531,
+        231.59999084472656,
+        308.1600036621094,
+        249.83999633789062
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_442><loc_482><loc_481><loc_520></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            283.1999816894531,
+            231.59999084472656,
+            308.1600036621094,
+            249.83999633789062
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "blur_026",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5556868542998143,
+    "processing_ms": 2037.9233159910655,
+    "centre_error_px": 0.28424381005001104,
+    "position_error_m": 0.5931846226798089,
+    "predicted_box": [
+      285.1199951171875,
+      233.51998901367188,
+      306.239990234375,
+      247.9199981689453
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        285.1199951171875,
+        233.51998901367188,
+        306.239990234375,
+        247.9199981689453
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_445><loc_486><loc_478><loc_516></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            285.1199951171875,
+            233.51998901367188,
+            306.239990234375,
+            247.9199981689453
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "blur_027",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.40942775364271167,
+    "processing_ms": 2034.6472899982473,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      286.3999938964844,
+      234.95999145507812,
+      304.32000732421875,
+      246.0
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        286.3999938964844,
+        234.95999145507812,
+        304.32000732421875,
+        246.0
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_447><loc_489><loc_475><loc_512></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            286.3999938964844,
+            234.95999145507812,
+            304.32000732421875,
+            246.0
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "blur_028",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.3497926444037144,
+    "processing_ms": 2043.4462899866048,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      287.67999267578125,
+      235.9199981689453,
+      303.03997802734375,
+      245.0399932861328
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        287.67999267578125,
+        235.9199981689453,
+        303.03997802734375,
+        245.0399932861328
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_449><loc_491><loc_473><loc_510></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            287.67999267578125,
+            235.9199981689453,
+            303.03997802734375,
+            245.0399932861328
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "blur_029",
+    "group": "blur",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.23119375530084132,
+    "processing_ms": 2030.0994280114537,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      288.32000732421875,
+      236.39999389648438,
+      302.3999938964844,
+      244.0800018310547
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        288.32000732421875,
+        236.39999389648438,
+        302.3999938964844,
+        244.0800018310547
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_450><loc_492><loc_472><loc_508></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            288.32000732421875,
+            236.39999389648438,
+            302.3999938964844,
+            244.0800018310547
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "distractor_030",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.849834917867531,
+    "processing_ms": 2033.2118869991973,
+    "centre_error_px": 0.1414375409604877,
+    "position_error_m": 0.07830978675780946,
+    "predicted_box": [
+      281.91998291015625,
+      226.79998779296875,
+      308.79998779296875,
+      254.1599884033203
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        281.91998291015625,
+        226.79998779296875,
+        308.79998779296875,
+        254.1599884033203
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_440><loc_472><loc_482><loc_529></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            281.91998291015625,
+            226.79998779296875,
+            308.79998779296875,
+            254.1599884033203
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "distractor_031",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.7648414311660829,
+    "processing_ms": 2049.347446009051,
+    "centre_error_px": 0.5004000109079649,
+    "position_error_m": 0.21440663793254777,
+    "predicted_box": [
+      286.3999938964844,
+      230.63999938964844,
+      305.6000061035156,
+      250.3199920654297
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        286.3999938964844,
+        230.63999938964844,
+        305.6000061035156,
+        250.3199920654297
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_447><loc_480><loc_477><loc_521></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            286.3999938964844,
+            230.63999938964844,
+            305.6000061035156,
+            250.3199920654297
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "distractor_032",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6946096719264061,
+    "processing_ms": 2035.2481930021895,
+    "centre_error_px": 0.5004000109079649,
+    "position_error_m": 0.39810733993249503,
+    "predicted_box": [
+      288.32000732421875,
+      232.55999755859375,
+      303.67999267578125,
+      248.39999389648438
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        288.32000732421875,
+        232.55999755859375,
+        303.67999267578125,
+        248.39999389648438
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_450><loc_484><loc_474><loc_517></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            288.32000732421875,
+            232.55999755859375,
+            303.67999267578125,
+            248.39999389648438
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "distractor_033",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6103519182139066,
+    "processing_ms": 2033.9334219897864,
+    "centre_error_px": 0.29529805273035964,
+    "position_error_m": 0.830977302710397,
+    "predicted_box": [
+      289.6000061035156,
+      234.47999572753906,
+      301.1199951171875,
+      246.0
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        289.6000061035156,
+        234.47999572753906,
+        301.1199951171875,
+        246.0
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_452><loc_488><loc_470><loc_512></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            289.6000061035156,
+            234.47999572753906,
+            301.1199951171875,
+            246.0
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "distractor_034",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.4531403333129365,
+    "processing_ms": 2038.9778899989324,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      290.239990234375,
+      234.95999145507812,
+      300.47998046875,
+      245.51998901367188
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        290.239990234375,
+        234.95999145507812,
+        300.47998046875,
+        245.51998901367188
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_453><loc_489><loc_469><loc_511></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            290.239990234375,
+            234.95999145507812,
+            300.47998046875,
+            245.51998901367188
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "distractor_035",
+    "group": "distractor",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.34193382109726705,
+    "processing_ms": 2059.980241989251,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      290.8800048828125,
+      236.39999389648438,
+      299.8399963378906,
+      244.55999755859375
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        290.8800048828125,
+        236.39999389648438,
+        299.8399963378906,
+        244.55999755859375
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_454><loc_492><loc_468><loc_509></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            290.8800048828125,
+            236.39999389648438,
+            299.8399963378906,
+            244.55999755859375
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_036",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5782277904092803,
+    "processing_ms": 2043.3432389982045,
+    "centre_error_px": 0.5192310634265488,
+    "position_error_m": 0.632453921618999,
+    "predicted_box": [
+      217.9199981689453,
+      63.599998474121094,
+      230.0800018310547,
+      75.1199951171875
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        217.9199981689453,
+        63.599998474121094,
+        230.0800018310547,
+        75.1199951171875
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_340><loc_132><loc_359><loc_156></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            217.9199981689453,
+            63.599998474121094,
+            230.0800018310547,
+            75.1199951171875
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_037",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5337492634185653,
+    "processing_ms": 2032.8423169994494,
+    "centre_error_px": 0.0632439850681186,
+    "position_error_m": 0.6159492570140958,
+    "predicted_box": [
+      213.44000244140625,
+      49.20000076293945,
+      225.59999084472656,
+      61.68000030517578
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        213.44000244140625,
+        49.20000076293945,
+        225.59999084472656,
+        61.68000030517578
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_333><loc_102><loc_352><loc_128></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            213.44000244140625,
+            49.20000076293945,
+            225.59999084472656,
+            61.68000030517578
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_038",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5337485936517092,
+    "processing_ms": 2045.746264004265,
+    "centre_error_px": 0.2545656163388022,
+    "position_error_m": 0.5592041610493738,
+    "predicted_box": [
+      210.239990234375,
+      40.07999801635742,
+      222.39999389648438,
+      52.55999755859375
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        210.239990234375,
+        40.07999801635742,
+        222.39999389648438,
+        52.55999755859375
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_328><loc_83><loc_347><loc_109></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            210.239990234375,
+            40.07999801635742,
+            222.39999389648438,
+            52.55999755859375
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_039",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5337485936517092,
+    "processing_ms": 2024.6165029966505,
+    "centre_error_px": 0.22803009997751628,
+    "position_error_m": 0.5233395716608796,
+    "predicted_box": [
+      209.59999084472656,
+      39.119998931884766,
+      221.75999450683594,
+      51.599998474121094
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        209.59999084472656,
+        39.119998931884766,
+        221.75999450683594,
+        51.599998474121094
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_327><loc_81><loc_346><loc_107></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            209.59999084472656,
+            39.119998931884766,
+            221.75999450683594,
+            51.599998474121094
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_040",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.6103513118837761,
+    "processing_ms": 2035.8661069913069,
+    "centre_error_px": 0.4049673826099231,
+    "position_error_m": 0.4055389267096507,
+    "predicted_box": [
+      208.95999145507812,
+      44.39999771118164,
+      220.47999572753906,
+      55.91999816894531
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        208.95999145507812,
+        44.39999771118164,
+        220.47999572753906,
+        55.91999816894531
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_326><loc_92><loc_344><loc_116></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            208.95999145507812,
+            44.39999771118164,
+            220.47999572753906,
+            55.91999816894531
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_041",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5859370964270932,
+    "processing_ms": 2030.032716007554,
+    "centre_error_px": 0.17205243873711598,
+    "position_error_m": 0.4299414085058118,
+    "predicted_box": [
+      209.59999084472656,
+      56.39999771118164,
+      221.1199951171875,
+      68.4000015258789
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        209.59999084472656,
+        56.39999771118164,
+        221.1199951171875,
+        68.4000015258789
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_327><loc_117><loc_345><loc_142></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            209.59999084472656,
+            56.39999771118164,
+            221.1199951171875,
+            68.4000015258789
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_042",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5550985170368846,
+    "processing_ms": 2032.2482810006477,
+    "centre_error_px": 0.392940046305379,
+    "position_error_m": 0.47792468612243927,
+    "predicted_box": [
+      211.51998901367188,
+      75.1199951171875,
+      223.67999267578125,
+      87.1199951171875
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        211.51998901367188,
+        75.1199951171875,
+        223.67999267578125,
+        87.1199951171875
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_330><loc_156><loc_349><loc_181></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            211.51998901367188,
+            75.1199951171875,
+            223.67999267578125,
+            87.1199951171875
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_043",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5550992135943894,
+    "processing_ms": 2033.903574993019,
+    "centre_error_px": 0.30593620327796117,
+    "position_error_m": 0.5075085457423829,
+    "predicted_box": [
+      214.72000122070312,
+      100.55999755859375,
+      226.87998962402344,
+      112.55999755859375
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        214.72000122070312,
+        100.55999755859375,
+        226.87998962402344,
+        112.55999755859375
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_335><loc_209><loc_354><loc_234></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            214.72000122070312,
+            100.55999755859375,
+            226.87998962402344,
+            112.55999755859375
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_044",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": true,
+    "iou": 0.5550985170368846,
+    "processing_ms": 2045.5847929988522,
+    "centre_error_px": 0.44271694232246217,
+    "position_error_m": 0.5523128665153215,
+    "predicted_box": [
+      219.83999633789062,
+      129.36000061035156,
+      232.0,
+      141.36000061035156
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        219.83999633789062,
+        129.36000061035156,
+        232.0,
+        141.36000061035156
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_343><loc_269><loc_362><loc_294></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            219.83999633789062,
+            129.36000061035156,
+            232.0,
+            141.36000061035156
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_045",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.47471754105255476,
+    "processing_ms": 2044.7703899990302,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      225.59999084472656,
+      162.0,
+      235.83999633789062,
+      172.0800018310547
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        225.59999084472656,
+        162.0,
+        235.83999633789062,
+        172.0800018310547
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_352><loc_337><loc_368><loc_358></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            225.59999084472656,
+            162.0,
+            235.83999633789062,
+            172.0800018310547
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_046",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.47471824843748944,
+    "processing_ms": 2082.837501002359,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      230.0800018310547,
+      195.1199951171875,
+      240.3199920654297,
+      205.1999969482422
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        230.0800018310547,
+        195.1199951171875,
+        240.3199920654297,
+        205.1999969482422
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_359><loc_406><loc_375><loc_427></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            230.0800018310547,
+            195.1199951171875,
+            240.3199920654297,
+            205.1999969482422
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "throw_047",
+    "group": "throw",
+    "positive": true,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.4984531917423632,
+    "processing_ms": 2101.4262399985455,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      236.47999572753906,
+      229.67999267578125,
+      246.72000122070312,
+      239.27999877929688
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        236.47999572753906,
+        229.67999267578125,
+        246.72000122070312,
+        239.27999877929688
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_369><loc_478><loc_385><loc_498></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            236.47999572753906,
+            229.67999267578125,
+            246.72000122070312,
+            239.27999877929688
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": true
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_048",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2057.9582209902583,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_049",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2046.898323998903,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      238.39999389648438,
+      178.3199920654297,
+      283.1999816894531,
+      222.95999145507812
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        238.39999389648438,
+        178.3199920654297,
+        283.1999816894531,
+        222.95999145507812
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_372><loc_371><loc_442><loc_464></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            238.39999389648438,
+            178.3199920654297,
+            283.1999816894531,
+            222.95999145507812
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_050",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2039.4323410000652,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_051",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2057.9096769943135,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_052",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2052.2183280118043,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      238.39999389648438,
+      178.3199920654297,
+      283.1999816894531,
+      222.95999145507812
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        238.39999389648438,
+        178.3199920654297,
+        283.1999816894531,
+        222.95999145507812
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_372><loc_371><loc_442><loc_464></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            238.39999389648438,
+            178.3199920654297,
+            283.1999816894531,
+            222.95999145507812
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_053",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2072.096488001989,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_054",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2078.966850996949,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_055",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2070.438829003251,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      238.39999389648438,
+      178.3199920654297,
+      283.1999816894531,
+      222.95999145507812
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        238.39999389648438,
+        178.3199920654297,
+        283.1999816894531,
+        222.95999145507812
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_372><loc_371><loc_442><loc_464></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            238.39999389648438,
+            178.3199920654297,
+            283.1999816894531,
+            222.95999145507812
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_056",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2059.100441998453,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_057",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2058.0998519872082,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_058",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2072.9254399921047,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      238.39999389648438,
+      178.3199920654297,
+      283.1999816894531,
+      222.95999145507812
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        238.39999389648438,
+        178.3199920654297,
+        283.1999816894531,
+        222.95999145507812
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_372><loc_371><loc_442><loc_464></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            238.39999389648438,
+            178.3199920654297,
+            283.1999816894531,
+            222.95999145507812
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  },
+  {
+    "backend": "florence2",
+    "id": "no_ball_059",
+    "group": "no_ball",
+    "positive": false,
+    "predicted": true,
+    "matched": false,
+    "iou": 0.0,
+    "processing_ms": 2080.3441629977897,
+    "centre_error_px": null,
+    "position_error_m": null,
+    "predicted_box": [
+      0.3199999928474426,
+      0.23999999463558197,
+      639.0399780273438,
+      479.2799987792969
+    ],
+    "metadata": {
+      "backend": "florence2",
+      "label": "a ball",
+      "bbox_xyxy": [
+        0.3199999928474426,
+        0.23999999463558197,
+        639.0399780273438,
+        479.2799987792969
+      ],
+      "confidence": null,
+      "task": "<CAPTION_TO_PHRASE_GROUNDING>",
+      "query": "a ball"
+    },
+    "raw_generation": {
+      "text": "</s><s>a ball<loc_0><loc_0><loc_998><loc_998></s>",
+      "parsed": {
+        "bboxes": [
+          [
+            0.3199999928474426,
+            0.23999999463558197,
+            639.0399780273438,
+            479.2799987792969
+          ]
+        ],
+        "labels": [
+          "a ball"
+        ]
+      },
+      "generated_tokens": 9,
+      "generation_capped": false
+    },
+    "centre_hit": false
+  }
+]

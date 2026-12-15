@@ -214,3 +214,5 @@ ros2 launch robom1_bringup sim.launch.py impact_demo:=true
 YOLOによるボール専用モデルの検証は [YOLO実カメラ手順](docs/yolo_ball_camera.md) を参照してください（`dev/yolo-ball-detection`）。
 
 待機中の柱・プレー中のシャトルの切り替えは [認識モードとROS接続](docs/world_recognition_modes.md) を参照してください。
+
+OpenCV・ボール専用YOLO・Florence-2の同一sim画像比較は [実測レポート](reports/recognition_comparison/README.md) を参照してください。

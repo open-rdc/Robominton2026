@@ -18,6 +18,7 @@ from std_srvs.srv import SetBool, Trigger
 from std_msgs.msg import String
 
 from robom1_mono_chase.ballistics import thrown_ball
+from robom1_mono_chase.synthetic_camera import render_ball_image
 from visualization_msgs.msg import Marker
 
 
@@ -142,19 +143,9 @@ class CameraFixture(Node):
         self.joint_pub.publish(joints)
         if not self.publish_images:
             return
-        c, s = math.cos(self.yaw), math.sin(self.yaw)
-        rotation = np.array([[c, -s, 0], [s, c, 0], [0, 0, 1.]])
-        camera = self.base+rotation @ np.array([.12, 0., 1.])
-        cp, sp = math.cos(self.camera_pitch), math.sin(self.camera_pitch)
-        mount = np.array([[cp, 0., sp], [0., 1., 0.], [-sp, 0., cp]])
-        local = (rotation @ mount).T @ (target-camera)
         width, height, focal = 640, 480, self.focal
-        image = np.full((height, width, 3), (35, 45, 25), np.uint8)
-        if self.visible and local[0] > .05 and (self.motion != 'throw' or elapsed >= 0):
-            u, v = width/2-focal*local[1]/local[0], height/2-focal*local[2]/local[0]
-            radius = max(1, int(focal*self.diameter/(2*local[0])))
-            if -radius <= u < width+radius and -radius <= v < height+radius:
-                cv2.circle(image, (int(round(float(u))), int(round(float(v)))), radius, (245,)*3, -1)
+        image, _ = render_ball_image(target,self.base,self.yaw,self.camera_pitch,focal,self.diameter,
+                                     self.visible and (self.motion != 'throw' or elapsed >= 0))
         msg = Image()
         msg.header.frame_id, msg.header.stamp = 'camera_optical_frame', stamp
         if self.encoding == 'mono8':

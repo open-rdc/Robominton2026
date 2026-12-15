@@ -16,3 +16,6 @@ __pycache__/
 # Optional YOLO runtime and downloaded model artifacts
 .venv-yolo/
 models/
+
+# Regenerated benchmark input frames and verbose per-run artifacts
+benchmark_runs/

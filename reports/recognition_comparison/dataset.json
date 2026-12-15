@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "ideal_000",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        378,
+        223,
+        413,
+        258
+      ],
+      "optical_xyz_m": [
+        0.105,
+        -0.0,
+        0.6999999999999997
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "35c03002c5dc02fab969dc6682263470be1067ff8bf6f4b3567390b0cca3ef8e"
+  },
+  {
+    "id": "ideal_001",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        303,
+        223,
+        338,
+        258
+      ],
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        0.6999999999999997
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "8bdba8ef1199fda3542c14b6c79e1d95f18e567756f714f42940b4808ed2a20f"
+  },
+  {
+    "id": "ideal_002",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        228,
+        223,
+        263,
+        258
+      ],
+      "optical_xyz_m": [
+        -0.105,
+        -0.0,
+        0.6999999999999997
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "3147fa1e41580767d104adc0c7ff47011458da9043565bd94d0e34c667d0a0d7"
+  },
+  {
+    "id": "ideal_003",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        383,
+        228,
+        408,
+        253
+      ],
+      "optical_xyz_m": [
+        0.15,
+        -0.0,
+        1.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "13db09c8b7f5f7e9cb1a19619c190e060e0fa55950dddd885f47c85a3daabeb2"
+  },
+  {
+    "id": "ideal_004",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        308,
+        228,
+        333,
+        253
+      ],
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "26ed57c95984674c230a897dc1ba92d096c2c75e9de46e3488295ca469c4ab49"
+  },
+  {
+    "id": "ideal_005",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        233,
+        228,
+        258,
+        253
+      ],
+      "optical_xyz_m": [
+        -0.15,
+        -0.0,
+        1.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "6b494f236ffa92821330c42a8ecb88ce9afb50dbd99d33af899ba04231f120d9"
+  },
+  {
+    "id": "ideal_006",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        389,
+        234,
+        402,
+        247
+      ],
+      "optical_xyz_m": [
+        0.3,
+        -0.0,
+        2.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "cda6a4f5b311323ffbe700335b7cba0c825f5187bd4aa2371004abc7184d3cfa"
+  },
+  {
+    "id": "ideal_007",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        314,
+        234,
+        327,
+        247
+      ],
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        2.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "b47949a5e700c234d3d343a07d2c8a8c2b8a3e6d8803adc868c1ff983ae6c925"
+  },
+  {
+    "id": "ideal_008",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        239,
+        234,
+        252,
+        247
+      ],
+      "optical_xyz_m": [
+        -0.3,
+        -0.0,
+        2.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "270275b27a5f22ab9ffb72a44d00c572870c7353c2bf7fbfdcfa7fb3320aa2a3"
+  },
+  {
+    "id": "ideal_009",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        391,
+        236,
+        400,
+        245
+      ],
+      "optical_xyz_m": [
+        0.44999999999999996,
+        -0.0,
+        3.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "4bdfd90817e10b4fb6e73b1fb9c1d5289c71eee5d80c2540c527a441c77966f4"
+  },
+  {
+    "id": "ideal_010",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        316,
+        236,
+        325,
+        245
+      ],
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        3.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "1bf22071dd93a68c185a26f8d3e23b08e045a3e1259d69d4c5194cbdef40bebe"
+  },
+  {
+    "id": "ideal_011",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        241,
+        236,
+        250,
+        245
+      ],
+      "optical_xyz_m": [
+        -0.44999999999999996,
+        -0.0,
+        3.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "f63df6d554e77ad8ba0aae3cab31f814f6d32734f3df25e389ad04ef1ca49fcd"
+  },
+  {
+    "id": "ideal_012",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        392,
+        237,
+        399,
+        244
+      ],
+      "optical_xyz_m": [
+        0.6,
+        -0.0,
+        4.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "cd2331d2e29f931610fba5463311476283409cdf40a2ab384231a3df1895bb22"
+  },
+  {
+    "id": "ideal_013",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        317,
+        237,
+        324,
+        244
+      ],
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        4.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "d86a6ba860baaa6650ea6d6821cd2ad1f39fafe24f5f5d1195e8c97f97434db4"
+  },
+  {
+    "id": "ideal_014",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        242,
+        237,
+        249,
+        244
+      ],
+      "optical_xyz_m": [
+        -0.6,
+        -0.0,
+        4.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "8a848ccaaa2d6eceddd73e3d219a3174f24d67ffba1ba53f381bb9a8be410497"
+  },
+  {
+    "id": "ideal_015",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        393,
+        238,
+        398,
+        243
+      ],
+      "optical_xyz_m": [
+        0.75,
+        -0.0,
+        5.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "ad628d50c910abaa134be75dc1d6bef3d2a791477eb8a1ca5d2c12ed3daffe25"
+  },
+  {
+    "id": "ideal_016",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        318,
+        238,
+        323,
+        243
+      ],
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        5.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "88358ee7ec8c4d9fc9ff0e97356bde2e0f954a373f0a6d15be3eba38cd5ba655"
+  },
+  {
+    "id": "ideal_017",
+    "group": "ideal",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        243,
+        238,
+        248,
+        243
+      ],
+      "optical_xyz_m": [
+        -0.75,
+        -0.0,
+        5.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "ec35e6a5d7c77e81bc4710d2fd3c95b44f0817ca2c113aa64de83b84b4645c05"
+  },
+  {
+    "id": "dim_018",
+    "group": "dim",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        283,
+        228,
+        308,
+        253
+      ],
+      "optical_xyz_m": [
+        -0.05,
+        -0.0,
+        1.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "fd383b039a340a7468b628d23255cb18302271d43ef652df406c7c89a8054fc0"
+  },
+  {
+    "id": "dim_019",
+    "group": "dim",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        287,
+        232,
+        304,
+        249
+      ],
+      "optical_xyz_m": [
+        -0.07500000000000001,
+        -0.0,
+        1.5
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "5afff203701651642b10860c962c04e56c49acd1cdd510a9b537f293da91b7e6"
+  },
+  {
+    "id": "dim_020",
+    "group": "dim",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        289,
+        234,
+        302,
+        247
+      ],
+      "optical_xyz_m": [
+        -0.1,
+        -0.0,
+        2.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "adc165bd13b5c1356cf49b77e1bc4aa1951dd916dbcdd60c3200ffb6ed45a5b4"
+  },
+  {
+    "id": "dim_021",
+    "group": "dim",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        291,
+        236,
+        300,
+        245
+      ],
+      "optical_xyz_m": [
+        -0.15000000000000002,
+        -0.0,
+        3.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "2e111b5e4b0e3c68159ec025525b7420cf56491ce579f3a879a357fcf1864d2b"
+  },
+  {
+    "id": "dim_022",
+    "group": "dim",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        292,
+        237,
+        299,
+        244
+      ],
+      "optical_xyz_m": [
+        -0.2,
+        -0.0,
+        4.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "2960dbe0f3a3e9c0ad86bc4b0d642c184b009cbbe1dfa40b71686fca87750705"
+  },
+  {
+    "id": "dim_023",
+    "group": "dim",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        293,
+        238,
+        298,
+        243
+      ],
+      "optical_xyz_m": [
+        -0.25,
+        -0.0,
+        5.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "59487f55ff2779ef723fb180a47f12aa30e535a0669d40046072d30da7f4a4ec"
+  },
+  {
+    "id": "blur_024",
+    "group": "blur",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        283,
+        228,
+        308,
+        253
+      ],
+      "optical_xyz_m": [
+        -0.05,
+        -0.0,
+        1.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "7b4b0c6503019eb071ebca806c23744b139414aeebe2fae4f0a3dffe43d0cd18"
+  },
+  {
+    "id": "blur_025",
+    "group": "blur",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        287,
+        232,
+        304,
+        249
+      ],
+      "optical_xyz_m": [
+        -0.07500000000000001,
+        -0.0,
+        1.5
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "1b96b9fc71a57f4839c8d79f0815534aa6f32d9342e27b5fba14e2e13d3881b1"
+  },
+  {
+    "id": "blur_026",
+    "group": "blur",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        289,
+        234,
+        302,
+        247
+      ],
+      "optical_xyz_m": [
+        -0.1,
+        -0.0,
+        2.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "b34af15e92ba303eef266587e5f8c79849021ad5a5723f9b1bbc33ba69c8ef93"
+  },
+  {
+    "id": "blur_027",
+    "group": "blur",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        291,
+        236,
+        300,
+        245
+      ],
+      "optical_xyz_m": [
+        -0.15000000000000002,
+        -0.0,
+        3.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "3c5a2c28f6b464a39ce4f677ef3c79232d078a39b1b71affe45730c57e91248c"
+  },
+  {
+    "id": "blur_028",
+    "group": "blur",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        292,
+        237,
+        299,
+        244
+      ],
+      "optical_xyz_m": [
+        -0.2,
+        -0.0,
+        4.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "f9e4e3efc1a733eb0d8ac82036e07f68d0339a3250a258d938840741a98f0885"
+  },
+  {
+    "id": "blur_029",
+    "group": "blur",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        293,
+        238,
+        298,
+        243
+      ],
+      "optical_xyz_m": [
+        -0.25,
+        -0.0,
+        5.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "6b8d8a257782e135b4331ed8d386821985cb54160ee9fd2184b7b0d405a56f51"
+  },
+  {
+    "id": "distractor_030",
+    "group": "distractor",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        283,
+        228,
+        308,
+        253
+      ],
+      "optical_xyz_m": [
+        -0.05,
+        -0.0,
+        1.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "28c4e7a8f1137660369619f05cda3b8717a8d8fd5f35ac34dc7f8307081cfc5c"
+  },
+  {
+    "id": "distractor_031",
+    "group": "distractor",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        287,
+        232,
+        304,
+        249
+      ],
+      "optical_xyz_m": [
+        -0.07500000000000001,
+        -0.0,
+        1.5
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "98fe5461cee715e0792223c4a8ad41c408a0f09327510412b87cb2ab0f469844"
+  },
+  {
+    "id": "distractor_032",
+    "group": "distractor",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        289,
+        234,
+        302,
+        247
+      ],
+      "optical_xyz_m": [
+        -0.1,
+        -0.0,
+        2.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "fddf269c07c28d82d30bc0af9c3b70ff1393295b78bfdd24829fb4dd8218d97d"
+  },
+  {
+    "id": "distractor_033",
+    "group": "distractor",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        291,
+        236,
+        300,
+        245
+      ],
+      "optical_xyz_m": [
+        -0.15000000000000002,
+        -0.0,
+        3.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "aa7a3526ede431ab7e0742f6a03b9c6f73846ff1fb424188a3b03fd4c90e7bf8"
+  },
+  {
+    "id": "distractor_034",
+    "group": "distractor",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        292,
+        237,
+        299,
+        244
+      ],
+      "optical_xyz_m": [
+        -0.2,
+        -0.0,
+        4.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "dc581481206d7b0745660ca9070e873d452e3ca2dfde5fe7744da44c758aad66"
+  },
+  {
+    "id": "distractor_035",
+    "group": "distractor",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        293,
+        238,
+        298,
+        243
+      ],
+      "optical_xyz_m": [
+        -0.25,
+        -0.0,
+        5.0
+      ],
+      "fully_visible": true
+    },
+    "focal": 500.0,
+    "image_sha256": "e733051dbdc2838e4d7a5755fbe2123e45879303b070827ec22652f5f1a6c9bf"
+  },
+  {
+    "id": "throw_036",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        219,
+        65,
+        228,
+        74
+      ],
+      "optical_xyz_m": [
+        -0.6,
+        -1.0615278499826664,
+        1.551630956030195
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "17049052c1a94d17826c3cd006521284dae8257fe6622456a44d9e01560ab5e4"
+  },
+  {
+    "id": "throw_037",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        215,
+        51,
+        224,
+        60
+      ],
+      "optical_xyz_m": [
+        -0.5971625441845617,
+        -1.0995203689979611,
+        1.4843835736442583
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "d05f0e89a143ba568c3a4575ea015d14127ff8d035bf7dc89d82fdc9e6065474"
+  },
+  {
+    "id": "throw_038",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        212,
+        42,
+        221,
+        51
+      ],
+      "optical_xyz_m": [
+        -0.5943250883691235,
+        -1.111438279305694,
+        1.434974790838272
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "d4694b76cc530101d15c29580c215ea2586eaabe3af59d7410e83166b2b701a0"
+  },
+  {
+    "id": "throw_039",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        211,
+        41,
+        220,
+        50
+      ],
+      "optical_xyz_m": [
+        -0.5914876325536851,
+        -1.0972815809058651,
+        1.4034046076122344
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "e5d4dcce181c93acc07902bdf746c8f19bb9204e6726ee8fc4110cdb95a3ff12"
+  },
+  {
+    "id": "throw_040",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        210,
+        46,
+        219,
+        55
+      ],
+      "optical_xyz_m": [
+        -0.5886501767382468,
+        -1.0570502737984742,
+        1.3896730239661472
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "b9a8fa55749090f9cdf3cc1f30447a7e555997ef16144f4ef0bbb2dda0911860"
+  },
+  {
+    "id": "throw_041",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        211,
+        58,
+        220,
+        67
+      ],
+      "optical_xyz_m": [
+        -0.5858127209228086,
+        -0.9907443579835213,
+        1.39378003990001
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "5a91915c1d7967f5741c610e7ec9d772ecbf2c13d6da64bb47f9a2eefce0a452"
+  },
+  {
+    "id": "throw_042",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        213,
+        77,
+        222,
+        86
+      ],
+      "optical_xyz_m": [
+        -0.5829752651073703,
+        -0.8983638334610073,
+        1.4157256554138224
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "41abb9c757fea828a7230df696a1d9b27b15988b4ff56e70bc323a799ef8936d"
+  },
+  {
+    "id": "throw_043",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        216,
+        102,
+        225,
+        111
+      ],
+      "optical_xyz_m": [
+        -0.5801378092919319,
+        -0.779908700230931,
+        1.4555098705075848
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "61a012a18f16e8b53ab5d415df8dbbebe1f9fc99df40085d07cadbece0f1473d"
+  },
+  {
+    "id": "throw_044",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        221,
+        131,
+        230,
+        140
+      ],
+      "optical_xyz_m": [
+        -0.5773003534764937,
+        -0.6353789582932925,
+        1.5131326851812972
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "e32c8012960d58188ea2dffbd839a41b1f56fe757407d0e66c1c46ef0dc18376"
+  },
+  {
+    "id": "throw_045",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        227,
+        164,
+        234,
+        171
+      ],
+      "optical_xyz_m": [
+        -0.5744628976610554,
+        -0.46477460764809253,
+        1.5885940994349594
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "905c5378272e24b61e7b780a5d477624e9ddb46b9b28b8a9207d4cb14d6a5f84"
+  },
+  {
+    "id": "throw_046",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        232,
+        197,
+        239,
+        204
+      ],
+      "optical_xyz_m": [
+        -0.5716254418456171,
+        -0.2680956482953307,
+        1.6818941132685714
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "b28c0cc799be35e49b69da665e1229eeb9e0b5f00159670b56b273229c65b5d5"
+  },
+  {
+    "id": "throw_047",
+    "group": "throw",
+    "positive": true,
+    "truth": {
+      "bbox_xyxy": [
+        238,
+        231,
+        245,
+        238
+      ],
+      "optical_xyz_m": [
+        -0.5687879860301788,
+        -0.04534208023500741,
+        1.7930327266821329
+      ],
+      "fully_visible": true
+    },
+    "focal": 250.0,
+    "image_sha256": "899faa608e681e4b3dafbb344d2a4e64e21c3e654d7e9be289d8ecb89ae77fed"
+  },
+  {
+    "id": "no_ball_048",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "d340de04d5c01c1a299aa851fc1714ca8d703f14c3de25e0948a7201381ff894"
+  },
+  {
+    "id": "no_ball_049",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "aaae6b3721970433d2a25ef9ba1f72a7d96c2736cfe01ab9fec064da674c2114"
+  },
+  {
+    "id": "no_ball_050",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "1e83ff2f61d269b8bb4a8104faeaf9aef4d5508b23a9b134d14133a33413adbd"
+  },
+  {
+    "id": "no_ball_051",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "d340de04d5c01c1a299aa851fc1714ca8d703f14c3de25e0948a7201381ff894"
+  },
+  {
+    "id": "no_ball_052",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "aaae6b3721970433d2a25ef9ba1f72a7d96c2736cfe01ab9fec064da674c2114"
+  },
+  {
+    "id": "no_ball_053",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "674faf7dd0a986d2c9d0996b52e8b4206e93688bf52b12add4b859484c48ed1a"
+  },
+  {
+    "id": "no_ball_054",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "d340de04d5c01c1a299aa851fc1714ca8d703f14c3de25e0948a7201381ff894"
+  },
+  {
+    "id": "no_ball_055",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "aaae6b3721970433d2a25ef9ba1f72a7d96c2736cfe01ab9fec064da674c2114"
+  },
+  {
+    "id": "no_ball_056",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "182c85f8b46ffaa049f11fde1e1c2ed688d6a4c15a486957ffc99f97cd05dd45"
+  },
+  {
+    "id": "no_ball_057",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "d340de04d5c01c1a299aa851fc1714ca8d703f14c3de25e0948a7201381ff894"
+  },
+  {
+    "id": "no_ball_058",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "aaae6b3721970433d2a25ef9ba1f72a7d96c2736cfe01ab9fec064da674c2114"
+  },
+  {
+    "id": "no_ball_059",
+    "group": "no_ball",
+    "positive": false,
+    "truth": {
+      "bbox_xyxy": null,
+      "optical_xyz_m": [
+        -0.0,
+        -0.0,
+        1.88
+      ],
+      "fully_visible": false
+    },
+    "focal": 500.0,
+    "image_sha256": "9f7ea79cccb4a1cf7f00f1b4f7477d8f7268b5d4fa9c336becc75dabb0923f29"
+  }
+]

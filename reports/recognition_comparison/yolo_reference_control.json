@@ -1,0 +1,30 @@
+{
+  "detected": true,
+  "processing_ms": 37.47285499412101,
+  "detection": {
+    "u": 324.37420654296875,
+    "v": 240.949462890625,
+    "diameter": 347.30259704589844
+  },
+  "detector": {
+    "backend": "yolo_onnx",
+    "model": "tennis_ball.onnx",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "input_size": [
+      640,
+      640
+    ],
+    "diameter_method": "yolo_bbox_mean",
+    "confidence": 0.9327915906906128,
+    "bbox_xyxy": [
+      150.46348571777344,
+      67.55758666992188,
+      498.28492736816406,
+      414.3413391113281
+    ],
+    "class_id": 0,
+    "class_name": "tennis-ball"
+  }
+}

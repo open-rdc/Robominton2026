@@ -1,0 +1,9 @@
+# Install only into the offline benchmark virtual environment.
+-r requirements-yolo.txt
+transformers==4.41.2
+timm==0.9.16
+einops==0.8.0
+# CPU PyTorch: torch==2.5.1+cpu and torchvision==0.20.1+cpu from official CPU index.
+# Plotting and image loading for report generation.
+matplotlib>=3.5,<4
+Pillow>=9
