@@ -216,3 +216,5 @@ YOLOによるボール専用モデルの検証は [YOLO実カメラ手順](docs/
 待機中の柱・プレー中のシャトルの切り替えは [認識モードとROS接続](docs/world_recognition_modes.md) を参照してください。
 
 OpenCV・ボール専用YOLO・Florence-2の同一sim画像比較は [実測レポート](reports/recognition_comparison/README.md) を参照してください。
+
+リアルタイム認識から追跡・台車接近までの構成は [ロボットとシステムの説明図](docs/ball_chase_system.md) を参照してください。

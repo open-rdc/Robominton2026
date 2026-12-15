@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1340" viewBox="0 0 1800 1340">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#35646d"/></marker>
+<marker id="control" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#a05e25"/></marker></defs>
+<rect width="1800" height="1340" fill="#ffffff"/>
+<style>text{font-family:'Noto Sans CJK JP',sans-serif;fill:#16333d}.title{font-size:36px;font-weight:700}.subtitle{font-size:22px}.lane{font-size:24px;font-weight:700}.node{font-size:23px;font-weight:700}.detail{font-size:18px}.tiny{font-size:16px}.arrow{fill:none;stroke:#35646d;stroke-width:3;marker-end:url(#arrow)}.cmd{fill:none;stroke:#a05e25;stroke-width:2.5;stroke-dasharray:7 5;marker-end:url(#control)}</style>
+<text x="40" y="58" class="title" text-anchor="start">リアルタイム映像から、球を追って移動するまで</text>
+<text x="40" y="102" class="subtitle" text-anchor="start">目標構成の処理フロー｜YOLO-Worldから実台車までの接続・対象選択は今後の統合項目</text>
+<rect x="40" y="155" width="290" height="260" rx="18" fill="#f4f7fa" stroke="#b9ced2" stroke-width="2"/>
+<text x="60" y="194" class="lane" text-anchor="start">実世界・カメラ入力</text>
+<rect x="355" y="155" width="680" height="260" rx="18" fill="#eaf7f6" stroke="#7cbdb9" stroke-width="2"/>
+<text x="380" y="194" class="lane" text-anchor="start">認識用の仮想環境</text>
+<rect x="1060" y="155" width="700" height="675" rx="18" fill="#edf5fc" stroke="#9ab6d1" stroke-width="2"/>
+<text x="1085" y="194" class="lane" text-anchor="start">ROS 2 Foxy：通常環境</text>
+<rect x="40" y="450" width="995" height="380" rx="18" fill="#edf8f0" stroke="#9cc8a8" stroke-width="2"/>
+<text x="370" y="493" class="lane" text-anchor="start">台車の移動制御</text>
+<rect x="65" y="235" width="240" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="185.0" y="270" class="node" text-anchor="middle">① Webカメラ</text>
+<text x="185.0" y="303" class="detail" text-anchor="middle">画像と取得時刻</text>
+<text x="185.0" y="330" class="detail" text-anchor="middle">単眼・直径50 mmの球</text>
+<rect x="380" y="235" width="280" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="520.0" y="270" class="node" text-anchor="middle">② 最新画像を取得</text>
+<text x="520.0" y="303" class="detail" text-anchor="middle">処理待ち画像をためない</text>
+<text x="520.0" y="330" class="detail" text-anchor="middle">各フレームに時刻を付ける</text>
+<rect x="710" y="235" width="300" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="860.0" y="270" class="node" text-anchor="middle">③ 対象を検出</text>
+<text x="860.0" y="303" class="detail" text-anchor="middle">YOLO-World / YOLOなど</text>
+<text x="860.0" y="330" class="detail" text-anchor="middle">枠・中心・種類・スコア</text>
+<rect x="1090" y="235" width="280" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="1230.0" y="270" class="node" text-anchor="middle">④ 結果をROSへ</text>
+<text x="1230.0" y="303" class="detail" text-anchor="middle">HTTP API → 受信ノード</text>
+<text x="1230.0" y="330" class="detail" text-anchor="middle">時刻・画像番号・候補一覧</text>
+<rect x="1440" y="235" width="280" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="1580.0" y="270" class="node" text-anchor="middle">⑤ 追う対象を選ぶ</text>
+<text x="1580.0" y="303" class="detail" text-anchor="middle">モード・対象エリアで絞る</text>
+<text x="1580.0" y="330" class="detail" text-anchor="middle">同じ対象の継続選択を追加</text>
+<rect x="1440" y="450" width="280" height="135" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="1580.0" y="485" class="node" text-anchor="middle">⑥ カメラ基準の3D位置</text>
+<text x="1580.0" y="518" class="detail" text-anchor="middle">校正値 K・歪み・既知直径</text>
+<text x="1580.0" y="545" class="detail" text-anchor="middle">Z ≈ fx × D / d</text>
+<text x="1580.0" y="572" class="detail" text-anchor="middle">検出枠だけでは距離は不明</text>
+<rect x="1090" y="450" width="280" height="135" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="1230.0" y="485" class="node" text-anchor="middle">⑦ 機体・odom座標へ</text>
+<text x="1230.0" y="518" class="detail" text-anchor="middle">取り付けTF ＋ 自己位置</text>
+<text x="1230.0" y="545" class="detail" text-anchor="middle">カメラ自身の移動を補正</text>
+<text x="1230.0" y="572" class="detail" text-anchor="middle">光学 z前方 → 台車 x前方</text>
+<rect x="1090" y="655" width="280" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="1230.0" y="690" class="node" text-anchor="middle">⑧ 観測をつなぐ</text>
+<text x="1230.0" y="723" class="detail" text-anchor="middle">時刻・鮮度・連続観測を確認</text>
+<text x="1230.0" y="750" class="detail" text-anchor="middle">位置の平滑化・対象の追跡</text>
+<rect x="1440" y="655" width="280" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="1580.0" y="690" class="node" text-anchor="middle">⑨ 現在の目標位置</text>
+<text x="1580.0" y="723" class="detail" text-anchor="middle">球の現在位置を床面へ投影</text>
+<text x="1580.0" y="750" class="detail" text-anchor="middle">現在位置へ近づく目標</text>
+<rect x="735" y="655" width="270" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="870.0" y="690" class="node" text-anchor="middle">⑩ 許可・停止の判定</text>
+<text x="870.0" y="723" class="detail" text-anchor="middle">未検出・観測が古い → 速度0</text>
+<text x="870.0" y="750" class="detail" text-anchor="middle">実機の停止機能とも連携</text>
+<rect x="420" y="655" width="270" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="555.0" y="690" class="node" text-anchor="middle">⑪ 接近速度を計算</text>
+<text x="555.0" y="723" class="detail" text-anchor="middle">位置誤差 → vx・vy</text>
+<text x="555.0" y="750" class="detail" text-anchor="middle">速度・加速度を制限</text>
+<rect x="65" y="655" width="270" height="125" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="200.0" y="690" class="node" text-anchor="middle">⑫ 台車の下位制御</text>
+<text x="200.0" y="723" class="detail" text-anchor="middle">/cmd_vel → 各輪の速度</text>
+<text x="200.0" y="750" class="detail" text-anchor="middle">実機ドライバ または sim</text>
+<rect x="65" y="475" width="270" height="115" rx="18" fill="#fff" stroke="#7ba5ae" stroke-width="2"/>
+<text x="200.0" y="510" class="node" text-anchor="middle">⑬ 4輪オムニ台車</text>
+<text x="200.0" y="543" class="detail" text-anchor="middle">前後・左右・斜めへ移動</text>
+<text x="200.0" y="570" class="detail" text-anchor="middle">ホイール直径100 mm</text>
+<polyline points="305,297 380,297" class="arrow"/>
+<polyline points="660,297 710,297" class="arrow"/>
+<polyline points="1010,297 1090,297" class="arrow"/>
+<polyline points="1370,297 1440,297" class="arrow"/>
+<polyline points="1580,360 1580,450" class="arrow"/>
+<polyline points="1440,517 1370,517" class="arrow"/>
+<polyline points="1230,585 1230,655" class="arrow"/>
+<polyline points="1370,717 1440,717" class="arrow"/>
+<polyline points="1580,780 1580,870 870,870 870,780" class="arrow"/>
+<polyline points="735,717 690,717" class="arrow"/>
+<polyline points="420,717 335,717" class="arrow"/>
+<polyline points="200,655 200,590" class="arrow"/>
+<polyline points="185,475 185,360" class="arrow"/>
+<text x="55" y="442" class="tiny" text-anchor="start">移動でカメラの見え方が変わる</text>
+<text x="1150" y="850" class="tiny" text-anchor="start">目標は観測ごとに更新</text>
+<polyline points="1225,235 1225,215 860,215 860,235" class="cmd"/>
+<text x="1000" y="208" class="tiny" text-anchor="middle" style="fill:#a05e25">モード指示：standby / playing</text>
+<text x="65" y="895" class="subtitle" text-anchor="start">認識 → 位置推定 → 追跡 → 接近 → 再観測を繰り返す</text>
+<rect x="40" y="935" width="1720" height="170" rx="18" fill="#fff8ed" stroke="#d5974a" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="65" y="972" class="lane" text-anchor="start">今後：落下地点へ先回りするときの目標生成</text>
+<rect x="65" y="1000" width="270" height="65" rx="18" fill="#fff" stroke="#d5974a" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="200" y="1041" class="detail" text-anchor="middle">連続した3D観測</text>
+<rect x="415" y="1000" width="270" height="65" rx="18" fill="#fff" stroke="#d5974a" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="550" y="1041" class="detail" text-anchor="middle">速度・軌道の推定</text>
+<rect x="765" y="1000" width="270" height="65" rx="18" fill="#fff" stroke="#d5974a" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="900" y="1041" class="detail" text-anchor="middle">落下点と残り時間</text>
+<rect x="1115" y="1000" width="270" height="65" rx="18" fill="#fff" stroke="#d5974a" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1250" y="1041" class="detail" text-anchor="middle">到達判断・経路生成</text>
+<rect x="1465" y="1000" width="270" height="65" rx="18" fill="#fff" stroke="#d5974a" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="1600" y="1041" class="detail" text-anchor="middle">目標位置を更新</text>
+<polyline points="335,1032 415,1032" class="cmd"/>
+<polyline points="685,1032 765,1032" class="cmd"/>
+<polyline points="1035,1032 1115,1032" class="cmd"/>
+<polyline points="1385,1032 1465,1032" class="cmd"/>
+<text x="65" y="1090" class="tiny" text-anchor="start">点線部分は未実装。球やシャトルの飛行モデルと、台車が間に合うかの判断が必要。</text>
+<rect x="40" y="1140" width="1720" height="130" rx="18" fill="#eff7f7" stroke="#b9ced2" stroke-width="2"/>
+<text x="65" y="1178" class="lane" text-anchor="start">現在の単眼sim（OpenCV）で確認済み</text>
+<text x="65" y="1215" class="subtitle" text-anchor="start">画像 → 球の距離推定 → TF変換 → 位置平滑化 → 比例制御 → /cmd_vel → 台車sim</text>
+<text x="65" y="1248" class="detail" text-anchor="start">認識API・ROS受信の通信はデモ入力で検証済み。実機カメラ＋Jetson＋モータの一体動作は未検証。</text>
+<text x="40" y="1310" class="detail" text-anchor="start">注：50 mm球の距離式をシャトルへそのまま適用しません。障害物回避・本格的な経路計画も今後の項目です。</text>
+</svg>
